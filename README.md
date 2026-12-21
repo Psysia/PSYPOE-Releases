@@ -76,6 +76,8 @@ These examples use saved prices. Check the selected league and refresh the quote
 
 Each launch checks GitHub for the latest stable release. Select **Update & restart** to install it, or check again in **Preferences**. The app verifies the signature and restores your current item and edit history. You can cancel during download. Keep the EXE in a writable folder.
 
+Starting in 1.6.3 the app checks a signed release attachment without using the anonymous GitHub REST API quota. If an older version reports a rate limit, save your work, close the app and replace `PSYPOE.exe` once. You can ignore `update.json` and `SHA256SUMS.txt` for installation.
+
 If WebView2 is missing, stay online for automatic setup. If setup fails, check the connection and installation permissions, then choose **Retry**. You can also install [Microsoft WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) and reopen the app. Local planning and PNG export work offline once WebView2 is available. Live prices require internet access.
 
 ### Start with a Trade2 search
@@ -120,6 +122,8 @@ Open **Protection** above existing modifiers. The choice applies to both **Best 
 One chosen core among six eligible modifiers has a **16.67%** chance to fracture. A modifier marked **Replace** still counts in the draw. Subsequent costs apply only on a hit. Enter a replacement price to include fresh bases after misses. Confirm the fracture on the actual listing before entering a manual ask.
 
 ## 第一次使用
+
+1.6.3 起，检查更新直接读取签名清单，不再占用匿名 GitHub REST API 额度。旧版若提示已达请求上限，保存工作区并退出后，用新版 `PSYPOE.exe` 替换一次即可。无需手动下载 `update.json`。
 
 ![PSYPOE 繁中工作台](images/workbench.png)
 
