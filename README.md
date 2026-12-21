@@ -103,6 +103,10 @@ Global currency quotes come from [poe.ninja](https://poe.ninja/poe2). China pric
 
 Pasted item text stays local. Exchange requests use public market data. Images load from the app. When you check listings or paste a search URL, the app sends the search ID or filters to the corresponding market. Refresh online listings after five minutes and check availability before trading. Results and manual asks stay out of saved item exports. The app does not interact with the game client or place orders. All chances and costs depend on modeled actions, allowed materials, weights and prices.
 
+### Start from a blank base
+
+Choose **Add existing modifier** above **Target mods**. Enter a roll, then choose **Add another** to keep filling in the same item. Finish once to apply all rows. Adding or removing existing modifiers updates rarity based on the actual prefix and suffix limits. Targets never affect the starting rarity. Use the pencil by the item level to override rarity for a known item.
+
 ### Modifier protection
 
 Open **Protection** above existing modifiers. The choice applies to both **Best chance** and **Lowest cost**.
@@ -146,6 +150,10 @@ One chosen core among six eligible modifiers has a **16.67%** chance to fracture
 5. 在右侧切换「原裝」与「成品」。绿色数值来自导入，蓝绿色数值来自预览，可以切换上下限和中间值。放大后可查看各条标签。用「成品加工」估算额外材料，用「材料清單」导出分支步骤、平均用量与实际消耗。
 
 手头已有特定通貨时，打开「比較起手」，输入名称或材料 ID，点「試用」。工坊会固定第一步，重算后续两条路线和预算。点「恢復自動比較」即回到自由选择。试用不会消耗材料，也不会写入装备存档。
+
+### 从白装手动录入
+
+选好底材，点「輸入已有詞綴」。填好第一条后，点「加入並繼續選擇」可以连续录入实值，最后一次确认。增删已有詞綴会根据底材的前綴和後綴容量自动调整稀有度。目標詞綴单独设置，不影响原装。若实物是只有一两条詞綴的稀有装备，点物品等級旁的铅笔即可手动指定。
 
 ### 锁词策略
 
