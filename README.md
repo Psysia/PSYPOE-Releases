@@ -8,6 +8,8 @@ Paste your gear or a Trade2 search. Keep the mods you care about, compare two ro
 
 粘贴游戏里的裝備或市集搜索链接，标出要保留的詞綴，比较两条路线。自己试做几步，看看花了多少，再带着结果回到规划，或查查直接买成品要多少钱。
 
+![PSYPOE 1.7.2 planner with prefix and suffix capacity, currency odds and a rare item preview](images/plan-17.png)
+
 | [▶ English overview · 1 min 08 s](https://raw.githubusercontent.com/Psysia/PSYPOE-Releases/main/media/PSYPOE-Overview-EN.mp4) | [▶ 中文介绍 · 1 分 18 秒](https://raw.githubusercontent.com/Psysia/PSYPOE-Releases/main/media/PSYPOE-Overview-ZH.mp4) |
 |:---:|:---:|
 | [![Watch PSYPOE in English](images/overview-en.jpg)](https://raw.githubusercontent.com/Psysia/PSYPOE-Releases/main/media/PSYPOE-Overview-EN.mp4) | [![观看 PSYPOE 中文介绍](images/overview-zh.jpg)](https://raw.githubusercontent.com/Psysia/PSYPOE-Releases/main/media/PSYPOE-Overview-ZH.mp4) |
@@ -19,7 +21,11 @@ Paste your gear or a Trade2 search. Keep the mods you care about, compare two ro
 
 ## Walkthrough
 
-[Craft](#roll-on-your-item)　·　[Spending](#track-your-spending)　·　[Double corruption](#double-corruption)　·　[Planning](#keep-or-replace)　·　[Budget](#spending-limit)　·　[Craft or buy](#craft-or-buy)　·　[Runes](#rune-modifiers)
+Screenshots show PSYPOE 1.7.2 with built-in examples and sample prices. The videos show the previous interface.
+
+以下截图来自 PSYPOE 1.7.2，使用内置范例和演示行情。视频保留旧版操作演示。
+
+[Craft](#roll-on-your-item)　·　[Odds](#compare-currency-odds)　·　[Materials](#browse-materials)　·　[Spending](#track-your-spending)　·　[Double corruption](#double-corruption)　·　[Planning](#keep-or-remove)　·　[Budget](#spending-limit)　·　[Craft or buy](#craft-or-buy)　·　[Runes](#rune-modifiers)
 
 ### Roll on your item
 
@@ -27,13 +33,37 @@ At the top left, the **lime Craft** button opens the bench. The **mint Plan** bu
 
 左上角的**青柠黄「模拟做装」**进入做装台，**薄荷青「返回规划」**带着当前结果回去重算。底材、目标和保护设置都能接着用。
 
-![The planner with a lime Craft button next to the PSYPOE logo](images/plan-17.png)
-
 Try the six-mod boots in **F1**. Select a Chaos Orb and preview the branch that removes maximum Mana. Filter by **Speed** and open the T2 row. In this example the chance of T2 movement speed is **3.57%** after that removal. The chance of both events together is **0.60%**. Filters only change what you see.
 
 按 **F1** 打开六条詞綴的「龍鱗長靴」示例。选「混沌石」，预览移除「最大魔力」的分支，再按「速度」筛选。该分支抽到 T2「移動速度」的概率是 **3.57%**，算上先移除指定詞綴的概率，整条分支是 **0.60%**。筛选不会改变抽取结果。
 
 ![The bench with the mint Plan button, Chaos Orb removal branch, tier weights and conditional odds](images/bench-17.png)
+
+### Compare currency odds
+
+Open **Currency odds** from the planner or bench. These item level 82 boots have three prefixes and a Dexterity suffix, leaving two suffix slots open. Choose fire, cold and lightning resistance at T3 or better. Choose **Any one** if a single match is enough, or **At least 2** if both rolls must match.
+
+这双物品等級 82 的「龍鱗長靴」已有一条「敏捷」，还有两个「後綴」空位。打开「通貨命中率」，勾选 T3 以上的「火焰抗性」「冰冷抗性」「閃電抗性」。只要一条就选「任一命中」，两条都要就选「至少 2 條」。
+
+| Currency · 通貨 | One roll · 单次命中 | Two rolls · 至少一条 | Two rolls · 两条都中 |
+|---|---:|---:|---:|
+| Exalted Orb · 崇高石 | 14.62% | 27.36% | 1.64% |
+| Greater Exalted Orb · 高階崇高石 | 24.97% | 44.62% | 4.82% |
+| Perfect Exalted Orb · 完美崇高石 | 41.96% | 68.57% | 13.91% |
+
+The two-roll estimates use the same grade twice without omens. The second roll excludes the modifier group already added. **Apply goals and plan** counts existing matches across the full route.
+
+表中按同一档通貨试算，不搭配「預兆」。第二抽会排除第一抽占用的群组，重新计算权重。点「套用目標並規劃」即可把已有命中算进整条路线。
+
+![T3 or better fire, cold or lightning resistance on two rolls](images/odds-en.png)
+
+### Browse materials
+
+Drag the icon strip or use the arrows in **Essences**, **Special** and **Socket**. Hover or focus a tile for its effect, price and restrictions. The dropdown follows your selection. Select **Use** or press **Space** to roll.
+
+在「精髓與合金」「特殊」「鑲嵌」里横向拖动图标栏，或点两侧箭头翻看。悬停查看材料效果、费用和限制，下拉列表与图标同步。拖动和选中不会消耗材料。
+
+![A hovered Essence of Hysteria shows its guaranteed modifier and the risk to protected modifiers](images/material-strip.png)
 
 ### Track your spending
 
@@ -51,15 +81,15 @@ Choose **Vaal ×2**. After the first corruption, select an Architect’s Orb to 
 
 ![Estimated double corruption branches and the enchantment pool](images/double-17.png)
 
-**Material coverage in 1.7** · The catalog lists 637 entries. Across supported bases, 563 have an action or preview, 56 support manual logging only and 18 are inactive. Some previews show candidates without verified odds.
+**Material coverage in 1.7.2** · The catalog lists 637 entries. Across supported bases, 563 have an action or preview, 56 support manual logging only and 18 are inactive. Some previews show candidates without verified odds.
 
-**通貨与材料覆盖范围** · 1.7 版共收录 637 项，跨底材有 563 项能操作或预览，56 项只支持手动记账，18 项停用。部分预览只列候选。点 **全部通貨** 可按类别、名称和效果查找。
+**通貨与材料覆盖范围** · 1.7.2 版共收录 637 项，跨底材有 563 项能操作或预览，56 项只支持手动记账，18 项停用。部分预览只列候选。点 **全部通貨** 可按类别、名称和效果查找。
 
-### Keep or replace
+### Keep or remove
 
-Keep life, evasion and two resistances. Pick movement speed and lightning resistance as the new goals.
+Keep life, evasion and two resistances. Mark Mana and Dexterity for removal. With no goals the planner stops after removal. Here, set movement speed and lightning resistance as the new goals.
 
-保留「生命」「閃避值」和两条抗性，把「移動速度」和「閃電抗性」设为目标。需要换掉的旧「詞綴」要标成「換掉」。
+保留「生命」「閃避值」和两条抗性，把「最大魔力」和「敏捷」设为「移除」。不设目标就只移除。图中另外指定了「移動速度」和「閃電抗性」。
 
 ![A six-mod item with four protected rolls and two replacements](images/02-existing-item.png)
 
@@ -75,7 +105,7 @@ If you have only one base, compare the chance of getting there on that item. If 
 
 The bar under each step shows how likely each outcome is. A 17.19% hit fills just over one sixth of the bar. Click the result you rolled to continue from the changed item.
 
-每一步底部的色条按实际概率分段。比如「命中」17.19%，蓝色只占约六分之一。点对应分支查看「詞綴」池和权重，选中游戏里实际出现的结果，再接着规划。
+每一步底部的色条按实际概率分段。比如「命中」17.19%，对应色条只占约六分之一。点对应分支查看「詞綴」池和权重，选中游戏里实际出现的结果，再接着规划。
 
 ![One outcome has a 17.19 percent chance on this branch](images/04-branch-map.png)
 
@@ -89,9 +119,9 @@ See how far the same budget goes with one item or with repeat attempts. Enter th
 
 ### Craft or buy
 
-Compare the lowest modeled crafting cost with matching listings for the original goal. In the example, crafting costs an estimated **41.489 D** and a matching pair is listed at **7 D**. The listing is about **34.49 D** cheaper. Check the league, rolls and availability before buying.
+Compare the lowest modeled crafting cost with matching listings for the original goal. In the example, crafting costs an estimated **42.671 D** and the sample listing is **7 D**. The listing is about **35.67 D** cheaper. Check the league, rolls and availability before buying.
 
-以最初的目标为例，低成本路线预期花费 **41.489 D**，符合条件的成品示例挂价为 **7 D**，直接买预计省下约 **34.49 D**。实际使用时请先刷新行情，核对联盟、具体数值和在售状态。
+以最初的目标为例，低成本路线预期花费 **42.671 D**，符合条件的成品示例挂价为 **7 D**，按这组样例估算，直接买可省约 **35.67 D**。实际使用时请先刷新行情，核对联盟、具体数值和在售状态。
 
 ![Matching Trade2 samples and the estimated savings for the original boots](images/trade-17.png)
 
@@ -132,13 +162,13 @@ Global currency quotes come from [poe.ninja](https://poe.ninja/poe2). China pric
 ### Start with your own gear
 
 1. Copy a normal, magic or rare item in the game. Press **Ctrl+V** in PSYPOE. Check the base, item level, rolls and fractures before import.
-2. Set existing modifiers to **Keep**, **Replace** or **Any**. Use **/** to choose multiple targets by tag and tier. Higher tiers qualify by default.
+2. Select **Keep** or **Remove**. To leave an item slot open, mark the modifier for removal and leave targets empty. **Any** is under **Manage → Advanced**. Use **/** to choose multiple targets by tag and tier. Higher tiers qualify by default.
 3. Compare **Best chance** with **Lowest cost**. Open **Map** to inspect weighted outcomes, follow an actual roll or replan from a finished step. Export an SVG, an item PNG or a text checklist.
    To test a specific starting move, open **First moves**, search for a material and select **Try**. The app replans both strategies and their budgets. Select **Restore auto** to compare all starts again.
 4. On Global, select **Check listings** in the workshop. The [bundled trade module](NOTICES.md) returns up to ten price-sorted samples. PSYPOE checks actual modifier tiers and excludes ambiguous listings. You can also enter an asking price manually. Enter the price of an identical replacement and choose **Replan**. **Budget** compares the current item with repeated independent starts. Use **Shop at this limit** to transfer the cap to the official Trade2 search. Check listings and combined stats manually.
 5. Prices refresh at launch and on **F5**. The desktop app retains a fallback snapshot. Unpriced actions are excluded from cost rankings. Switch between Chaos, Exalted and Divine Orbs without changing the model. Item data and weights ship with application releases.
 
-**Ctrl+S** opens local saves, **Ctrl+O** imports JSON, **Ctrl+Z / Y** undo and redo. Save your current item before exporting a full backup. **F1** opens help and data coverage. Click the current item to browse bases or a currency icon to inspect a material. Click a step name to explore its outcomes. Try the **Katla’s Gloom** example in **F1** to see how socket availability, rune modifiers and first-step costs interact. Preferences include two dark palettes, a light theme, compact layout, T1–T3 highlights, internal tags, bundled artwork and session restore.
+**Ctrl+S** opens local saves, **Ctrl+O** imports JSON, **Ctrl+Z / Y** undo and redo. Save your current item before exporting a full backup. **F1** opens help and data coverage. Click the current item to browse bases or a currency icon to inspect a material. Click a step name to explore its outcomes. Try the **Katla’s Gloom** example in **F1** to see how socket availability, rune modifiers and first-step costs interact. Preferences include three dark palettes, a light theme, compact layout, T1–T3 highlights, internal tags, bundled artwork and session restore.
 
 Pasted item text stays local. Exchange requests use public market data. Images load from the app. When you check listings or paste a search URL, the app sends the search ID or filters to the corresponding market. Refresh online listings after five minutes and check availability before trading. Results and manual asks stay out of saved item exports. The app does not interact with the game client or place orders. All chances and costs depend on modeled actions, allowed materials, weights and prices.
 
@@ -156,7 +186,7 @@ Open **Protection** above existing modifiers. The choice applies to both **Best 
 | Fracture first | Pick one existing core. A miss ends the attempt. An already locked core costs no extra orb. |
 | Preserve | Check the modifiers you need. The solver excludes any modeled action that could remove one and stops if there is no safe route. |
 
-One chosen core among six eligible modifiers has a **16.67%** chance to fracture. A modifier marked **Replace** still counts in the draw. Subsequent costs apply only on a hit. Enter a replacement price to include fresh bases after misses. Confirm the fracture on the actual listing before entering a manual ask.
+One chosen core among six eligible modifiers has a **16.67%** chance to fracture. A modifier marked **Remove** still counts in the draw. Subsequent costs apply only on a hit. Enter a replacement price to include fresh bases after misses. Confirm the fracture on the actual listing before entering a manual ask.
 
 ## 第一次使用
 
@@ -172,6 +202,17 @@ One chosen core among six eligible modifiers has a **16.67%** chance to fracture
 
 顶部可选「简中」「繁中」或「EN」。点击联盟名称，单独选择「國際服」或「國服」行情。国际服玩家使用简中补丁时，行情仍选「國際服」。切换区服后，工坊会重算路线。两服的报价快照和手动单价分别保存。
 
+### 比较通貨命中率
+
+![选择三种 T3 以上抗性，查看连抽两条的命中分布和材料费](images/odds-zh.png)
+
+在「目標詞綴」旁或「模擬做裝」里点「通貨命中率」。以空出两个後綴的位置为例，先点「清空」，再点「＋ 火、冰、雷抗性」。接受任一条时选「任一命中」，两条都要就选「至少 2 條」。选择「連抽兩條」可以对比各档「崇高石」与「預兆」，每行显示恰好命中 0、1、2 条的概率和材料费。第二抽会排除首抽已占用的群组，重新计算权重。
+
+- 只比较当前裝備上可用的操作。「單次」包括各档「蛻變石」「增幅石」「富豪石」「崇高石」「混沌石」，以及能命中的已核对「精髓」或抗性转换。新命中按整池加权，搜索只控制候选列表。涉及「混沌石」时按每个移除分支加权。可在此窗口临时显示误删风险，不会修改制作保护设置。
+- 直接试算不含「點金石」四抽、催化倍率和未核实的特殊池。查不到权重的结果不当成 0%。材料费按本次操作计算，未计重试或重做。模拟和规划都不能保证游戏中的实际结果。
+- 点「套用目標並規劃」会替换当前目标，沿用原裝備和保留标记，按成品达标条件计算整条路线。任选可选最多 12 个互不冲突的常规候选，最多要求命中 7 条，仍受实际前綴、後綴容量限制。工坊默认接受所选階級或更高階級，勾「限此階」可只接受该階級。已有命中计入目标，达到门槛即可停手。要试固定顺序，请使用全部必需的目标。
+- 「比較起手」可查看第一步不同通貨对后续整条路线的影响。切换到「模擬做裝」后，每次操作都可以打开「通貨命中率」重新比较。
+
 ### 从查价器进入工坊
 
 复制查价器打开的官方市集搜索结果页完整网址，在工坊按 **Ctrl+V**。国际服一次最多显示 10 件。支持搜索码和 `?q=` 链接。搜索已失效时，请从查价器重新搜索。腾讯市集要求登录时，在已登录的网页复制单件装备文字，粘贴到弹窗并输入标价。工坊不会读取浏览器 Cookie。
@@ -185,8 +226,8 @@ One chosen core among six eligible modifiers has a **16.67%** chance to fracture
 ### 从游戏内导入
 
 1. 在游戏中指向普通、魔法或稀有装备，按 **Ctrl+C**，切回 PSYPOE 按 **Ctrl+V**。核对底材、物品等級、实际数值与「破裂詞綴」。遇到重名或多个可能来源时，可尝试 **Ctrl+Alt+C** 的详细文本，也可以逐条选择。想先试手，可按 **F1** 载入「匕首」、满六条或「卡特拉的愁悵」范例。
-2. 选择「保留」「換掉」或「不限」。点被替换行的「改成…」可直接选择新目标。原有同族存在更高階时，会先定位到等級允许的最高階。默认避开可能误删保留项的操作。若要尝试带风险的路线，可在「製作設定」中启用并查看误删概率。已锁定的「破裂詞綴」无法换掉。
-3. 按 **/** 搜索名称、ID、階級和标签，可以同时选中「火焰」「閃電」「異常狀態」等多个标签，筛选会取交集。默认接受更高階，勾选「限此階」可限定目标。被标记为「換掉」的旧詞綴需要消失。
+2. 选择「保留」或「移除」。没设目标时只移除，不补空位。「不限」在「批次調整 → 進階設定」中。点「改成…」会限定同侧，前綴只显示前綴，後綴只显示後綴。原有同族存在更高階时，会先定位到等級允许的最高階。默认避开可能误删保留项的操作。若要尝试带风险的路线，可在「製作設定」中启用并查看误删概率。已锁定的「破裂詞綴」无法换掉。
+3. 按 **/** 搜索名称、ID、階級和标签，可以同时选中「火焰」「閃電」「異常狀態」等多个标签，筛选会取交集。默认接受更高階，勾选「限此階」可限定目标。被标记为「移除」的旧詞綴需要消失。
 4. 在目标下方的「製作路線」对比「成功率最高」和「成本最低」。点步骤中的图标查通貨用途、价格和限制。点步骤名称或「分支圖」查看各个结果、权重和概率，选中游戏里的实际结果。一次消耗产生的多个结果会分开展示，费用只收一次。步骤不完整或误删保留项时，重新贴上真实装备再规划。
 5. 在右侧切换「原裝」与「成品」。绿色数值来自导入，蓝绿色数值来自预览，可以切换上下限和中间值。放大后可查看各条标签。用「成品加工」估算额外材料，用「材料清單」导出分支步骤、平均用量与实际消耗。
 
@@ -206,7 +247,7 @@ One chosen core among six eligible modifiers has a **16.67%** chance to fracture
 | 锁词优先 | 选一条已有詞綴作为核心。命中后才继续，锁错就停手。核心已经锁定时不会重复计费。 |
 | 绝对保值 | 勾选要保留的詞綴。求解器排除已建模操作中任何可能移除它们的步骤，无安全路线就停手。 |
 
-六条都可以破裂时，指定一条的首步命中率是 **16.67%**。标为「換掉」的詞綴仍会参与抽取。后续材料只在命中后计费。输入重做底材价格，才能把锁错后重新购买的成本算进去。手动填写市集价格前，请确认挂单的核心已破裂。
+六条都可以破裂时，指定一条的首步命中率是 **16.67%**。标为「移除」的詞綴仍会参与抽取。后续材料只在命中后计费。输入重做底材价格，才能把锁错后重新购买的成本算进去。手动填写市集价格前，请确认挂单的核心已破裂。
 
 ### 从实际结果继续规划
 
@@ -227,7 +268,7 @@ One chosen core among six eligible modifiers has a **16.67%** chance to fracture
 
 ## 底材与通貨
 
-工作台围绕当前装备连续排列。点**装备图片或名称**打开「底材圖鑑」，点顶部**「通貨」**打开材料库。输入中英文名称，悬停或用 Tab 聚焦查看详情。底材、通貨和步骤图标已内置。共用图标的不同階通貨另标 Ⅱ、Ⅲ。偏好设置提供靛蓝和暖橙两种深色配色、浅色主题与「放大底材圖示」。
+工作台围绕当前装备连续排列。点**装备图片或名称**打开「底材圖鑑」，点顶部**「通貨」**打开材料库。输入中英文名称，悬停或用 Tab 聚焦查看详情。底材、通貨和步骤图标已内置。共用图标的不同階通貨另标 Ⅱ、Ⅲ。裝備保留普通白、魔法蓝、稀有金三种双层边框和纹饰。偏好设置提供螢光綠、靛藍和暖橙三种深色配色、浅色主题与「放大底材圖示」。
 
 ### 暖橙配色与底材图鉴
 
