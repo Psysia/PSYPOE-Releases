@@ -36,9 +36,9 @@ If you have only one base, compare the chance of getting there on that item. If 
 
 ### Follow a roll
 
-Open a step to see its weighted outcomes. Pick the result you rolled and replan from the changed item.
+The bar under each step shows how likely each outcome is. A 17.19% hit fills just over one sixth of the bar. Click the result you rolled to continue from the changed item.
 
-点步骤名称，查看这一步的「詞綴」池、权重和概率。选中游戏里实际出现的结果，再接着规划。
+每一步底部的色条按实际概率分段。比如「命中」17.19%，蓝色只占约六分之一。点对应分支查看「詞綴」池和权重，选中游戏里实际出现的结果，再接着规划。
 
 ![One outcome has a 17.19 percent chance on this branch](images/04-branch-map.png)
 
