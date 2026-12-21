@@ -1,0 +1,75 @@
+﻿1
+00:00:00,450 --> 00:00:01,839
+Is one more roll worth it?
+
+2
+00:00:02,095 --> 00:00:03,801
+Try it in PSYPOE first.
+
+3
+00:00:03,985 --> 00:00:09,434
+Simulate a craft, plan your next move, and check trade prices for Path of Exile 2.
+
+4
+00:00:09,784 --> 00:00:12,659
+Paste your gear or a trade link from your price checker.
+
+5
+00:00:12,801 --> 00:00:17,017
+Even on a full item, choose which mods to keep and which to replace.
+
+6
+00:00:17,128 --> 00:00:20,560
+Can't risk a key mod? Block any step that might remove it.
+
+7
+00:00:20,660 --> 00:00:25,054
+Set your targets. Compare the best odds with the lowest expected cost.
+
+8
+00:00:25,352 --> 00:00:28,617
+Want to roll it yourself? Click Craft at the top left.
+
+9
+00:00:28,707 --> 00:00:31,700
+Select a Chaos Orb to see which mod you might lose.
+
+10
+00:00:31,760 --> 00:00:35,018
+Filter by tag to see each tier's weight and chance.
+
+11
+00:00:35,098 --> 00:00:37,793
+Try a specific outcome without adding it to your bill.
+
+12
+00:00:37,966 --> 00:00:40,936
+When you're ready to roll, start tracking your spend.
+
+13
+00:00:41,058 --> 00:00:44,648
+Watch the total in Divine, Chaos, and Exalted Orbs.
+
+14
+00:00:44,702 --> 00:00:47,283
+Undo a roll and its cost comes off the bill.
+
+15
+00:00:47,487 --> 00:00:50,721
+Browse essences, omens, and runes for your item.
+
+16
+00:00:50,874 --> 00:00:55,204
+Thinking of double corruption? Preview the enchants and the risk of destruction.
+
+17
+00:00:55,418 --> 00:00:58,166
+Go back to the planner and pick up from that exact roll.
+
+18
+00:00:58,220 --> 00:01:02,407
+Compare the estimate with a matching listing. Craft it or buy it?
+
+19
+00:01:02,746 --> 00:01:05,730
+Download PSYPOE for Windows and try your own gear.

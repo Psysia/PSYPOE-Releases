@@ -4,19 +4,56 @@
 
 **[Download PSYPOE.exe · 下载轻量版](https://github.com/Psysia/PSYPOE-Releases/releases/latest/download/PSYPOE.exe)**　·　[Release notes](https://github.com/Psysia/PSYPOE-Releases/releases/latest)　·　[English guide](#english)　·　[中文指南](#第一次使用)　·　[Credits](NOTICES.md)
 
-**No GitHub login needed.** Paste your gear, mark the modifiers you want to keep and compare two ways to reach your target. Then check what a matching finished item costs on Trade2.
+Paste your gear or a Trade2 search. Keep the mods you care about, compare two routes, then try a roll and see what it cost. Return to the planner with the result or check what a matching item sells for.
 
-**免登录下载与更新。** 一双「龍鱗長靴」已经有六条「詞綴」，只想换掉两条。保留哪四条，剩下的先改哪一条，自己做还是直接买？从游戏里复制装备，按 **Ctrl+V** 就能开始。
+粘贴游戏里的裝備或市集搜索链接，标出要保留的詞綴，比较两条路线。自己试做几步，看看花了多少，再带着结果回到规划，或查查直接买成品要多少钱。
 
-![PSYPOE workbench showing the current boots, protected rolls, targets, a preview and two crafting routes](images/01-workbench.png)
+| [▶ English overview · 1 min 08 s](https://raw.githubusercontent.com/Psysia/PSYPOE-Releases/main/media/PSYPOE-Overview-EN.mp4) | [▶ 中文介绍 · 1 分 18 秒](https://raw.githubusercontent.com/Psysia/PSYPOE-Releases/main/media/PSYPOE-Overview-ZH.mp4) |
+|:---:|:---:|
+| [![Watch PSYPOE in English](images/overview-en.jpg)](https://raw.githubusercontent.com/Psysia/PSYPOE-Releases/main/media/PSYPOE-Overview-EN.mp4) | [![观看 PSYPOE 中文介绍](images/overview-zh.jpg)](https://raw.githubusercontent.com/Psysia/PSYPOE-Releases/main/media/PSYPOE-Overview-ZH.mp4) |
+| [Download MP4](https://raw.githubusercontent.com/Psysia/PSYPOE-Releases/main/media/PSYPOE-Overview-EN.mp4) · [Subtitles](https://raw.githubusercontent.com/Psysia/PSYPOE-Releases/main/media/PSYPOE-Overview-EN.srt) | [下载 MP4](https://raw.githubusercontent.com/Psysia/PSYPOE-Releases/main/media/PSYPOE-Overview-ZH.mp4) · [独立字幕](https://raw.githubusercontent.com/Psysia/PSYPOE-Releases/main/media/PSYPOE-Overview-ZH.srt) |
 
-**One file, about 27 MiB.** PSYPOE uses Windows WebView2. If missing, the included Microsoft installer downloads and sets it up automatically. The workshop opens as soon as it is ready.
+**Windows x64 · Single EXE · No GitHub sign-in.** Both videos include voiceover and captions. Prices and listings are examples. WebView2 installs automatically if needed.
 
-**只需一个 EXE，约 27 MiB。** 已有 WebView2 会直接进入工坊。缺少时由微软安装器自动联网下载安装，完成后继续打开工坊。换电脑时如需个人存档，请先[导出备份](#本地工作区)。
+**单文件轻量版，免登录下载和更新。** 两版视频均含女声和字幕，演示采用示例行情。缺少 WebView2 时会自动联网安装。换电脑前请先[导出备份](#本地工作区)。
 
 ## Walkthrough
 
-[Keep or replace](#keep-or-replace)　·　[Routes](#two-strategies)　·　[Branches](#follow-a-roll)　·　[Budget](#spending-limit)　·　[Craft or buy](#craft-or-buy)　·　[Runes](#rune-modifiers)
+[Craft](#roll-on-your-item)　·　[Spending](#track-your-spending)　·　[Double corruption](#double-corruption)　·　[Planning](#keep-or-replace)　·　[Budget](#spending-limit)　·　[Craft or buy](#craft-or-buy)　·　[Runes](#rune-modifiers)
+
+### Roll on your item
+
+At the top left, the **lime Craft** button opens the bench. The **mint Plan** button brings the current item back to the planner. Both use the same item, targets and protection settings.
+
+左上角的**青柠黄「模拟做装」**进入做装台，**薄荷青「返回规划」**带着当前结果回去重算。底材、目标和保护设置都能接着用。
+
+![The planner with a lime Craft button next to the PSYPOE logo](images/plan-17.png)
+
+Try the six-mod boots in **F1**. Select a Chaos Orb and preview the branch that removes maximum Mana. Filter by **Speed** and open the T2 row. In this example the chance of T2 movement speed is **3.57%** after that removal. The chance of both events together is **0.60%**. Filters only change what you see.
+
+按 **F1** 打开六条詞綴的「龍鱗長靴」示例。选「混沌石」，预览移除「最大魔力」的分支，再按「速度」筛选。该分支抽到 T2「移動速度」的概率是 **3.57%**，算上先移除指定詞綴的概率，整条分支是 **0.60%**。筛选不会改变抽取结果。
+
+![The bench with the mint Plan button, Chaos Orb removal branch, tier weights and conditional odds](images/bench-17.png)
+
+### Track your spending
+
+Select **Start tracking**, then **Use** or press **Space** to roll. The bill shows one total converted to Divine, Chaos and Exalted Orbs at each roll’s rates. Missing prices are listed separately. **Try this outcome** changes the simulated item for free. **Ctrl+Z** reverses the last action and its charge. **Restore start** keeps the bill across repeated attempts.
+
+点 **开始记账**，再点 **使用** 或按空格抽取。D、C、E 是同一笔花费按每次操作时的行情分别折算成「神聖石」「混沌石」「崇高石」，缺报价的材料单列。**试选此结果** 不扣费。**Ctrl+Z** 同步撤销操作和费用，**还原起手** 保留账单，方便连续重做。
+
+![One sample bill for three Chaos Orbs, shown in three units](images/ledger-17.png)
+
+### Double corruption
+
+Choose **Vaal ×2**. After the first corruption, select an Architect’s Orb to inspect the enchantment and destruction branches. The odds shown here are estimates. Trial outcomes never touch the game.
+
+打开 **瓦爾 · 雙瓦**，第一次汙染后选「策匠石」，可以查看附魔和摧毁分支。这里展示的是估算概率。模拟不会操作游戏。
+
+![Estimated double corruption branches and the enchantment pool](images/double-17.png)
+
+**Material coverage in 1.7** · The catalog lists 637 entries. Across supported bases, 563 have an action or preview, 56 support manual logging only and 18 are inactive. Some previews show candidates without verified odds.
+
+**通貨与材料覆盖范围** · 1.7 版共收录 637 项，跨底材有 563 项能操作或预览，56 项只支持手动记账，18 项停用。部分预览只列候选。点 **全部通貨** 可按类别、名称和效果查找。
 
 ### Keep or replace
 
@@ -52,11 +89,11 @@ See how far the same budget goes with one item or with repeat attempts. Enter th
 
 ### Craft or buy
 
-On Global, PSYPOE checks up to ten Trade2 listings against your base, protected tiers and targets. You can also paste a search URL opened by your price checker and pick an item yourself.
+Compare the lowest modeled crafting cost with matching listings for the original goal. In the example, crafting costs an estimated **41.489 D** and a matching pair is listed at **7 D**. The listing is about **34.49 D** cheaper. Check the league, rolls and availability before buying.
 
-国际服查价会沿用当前底材、目标和保留条件。也可以按 **Ctrl+V** 粘贴查价器打开的市集搜索网址，自选一件装备比较。图里的 **7 D 是手动试价**。没有符合条件的成品时，工坊会告诉你缺少可比价格。
+以最初的目标为例，低成本路线预期花费 **41.489 D**，符合条件的成品示例挂价为 **7 D**，直接买预计省下约 **34.49 D**。实际使用时请先刷新行情，核对联盟、具体数值和在售状态。
 
-![Expected crafting cost compared with a manually entered example price](images/06-craft-or-buy.png)
+![Matching Trade2 samples and the estimated savings for the original boots](images/trade-17.png)
 
 ### Rune modifiers
 
