@@ -22,7 +22,9 @@ The bundled CPython runtime is from [python-build-standalone](https://github.com
 
 - [poe2brain](https://github.com/lifan-builds/poe2brain) supplied source records for a reduced, translated catalog. [PoE2 Foundry](notices/foundry.txt) supplied item illustrations and additional cross-checks. [Path of Building 2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) supplied additional item details and localization.
 - [PoE2DB](https://poe2db.tw/tw/Modifiers) supplied modifier tables, tag names, item references, Traditional Chinese terminology and item images. [Craft of Exile](https://beta.craftofexile.com/?game=poe2) supplied community weight estimates. The probabilities shown apply only to the modeled outcomes.
-- [poe.ninja](https://poe.ninja/poe2) supplies exchange quotes. [Trade2](https://www.pathofexile.com/trade2) supplies listing and filter data. Check the league, timestamp and individual item before trading. No orders are placed by the workshop.
+- [OpenCC](https://github.com/BYVoid/OpenCC) supplies the offline Simplified Chinese conversion dictionaries. See the [license and dictionary credits](notices/opencc.txt). PSYPOE also adapts item names and modifier templates from poe2brain 0.10.0 to recognize copied equipment.
+- [POE Currency Watch](https://poecurrency.top/api.html) supplies OCR buy quotes for the China market for personal, non-commercial use. Its hourly cache can contain items sampled at different times. [Tencent Trade2](https://poe.game.qq.com/trade2/search/poe2) may require sign-in.
+- [poe.ninja](https://poe.ninja/poe2) supplies Global exchange quotes. [Trade2](https://www.pathofexile.com/trade2) supplies listing and filter data. Check the league, timestamp and individual item before trading. No orders are placed by the workshop.
 
 ## Windows and update components
 
