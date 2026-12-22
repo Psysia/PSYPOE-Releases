@@ -21,9 +21,19 @@ Paste your gear or a Trade2 search. Keep the mods you care about, compare two ro
 
 ## Walkthrough
 
-Screenshots show PSYPOE 1.7.2 with built-in examples and sample prices. The videos show the previous interface.
+### Neon · 霓虹皮肤
 
-以下截图来自 PSYPOE 1.7.2，使用内置范例和演示行情。视频保留旧版操作演示。
+**Classic stays the default.** In 1.8.0, choose **Preferences → Interface skin → Neon** and save. The bench shows 18 orbs beside the open modifier pool. Flick a material strip to scroll and press again to stop.
+
+**默认仍是经典界面。** 在 1.8.0 版中，选 **偏好設定 → 介面樣式 → 霓虹 → 儲存偏好**，随时可切回「經典」。做装台把 18 种常规通貨排成 6 列 3 行，右侧展开詞綴池。横向轻甩材料栏，松手后会减速滑行，再按一下就能停住。
+
+![PSYPOE 1.8.0 Neon bench with the in-game item card, compact currency grid, omens and modifier pool](images/neon-18.png)
+
+### Classic · 经典界面
+
+The Classic screenshots use PSYPOE 1.7.2. All examples use sample prices. The videos show an earlier version.
+
+经典界面截图来自 PSYPOE 1.7.2。示例使用演示行情，视频保留旧版操作演示。
 
 [Craft](#roll-on-your-item)　·　[Odds](#compare-currency-odds)　·　[Materials](#browse-materials)　·　[Spending](#track-your-spending)　·　[Double corruption](#double-corruption)　·　[Planning](#keep-or-remove)　·　[Budget](#spending-limit)　·　[Craft or buy](#craft-or-buy)　·　[Runes](#rune-modifiers)
 
@@ -81,9 +91,9 @@ Choose **Vaal ×2**. After the first corruption, select an Architect’s Orb to 
 
 ![Estimated double corruption branches and the enchantment pool](images/double-17.png)
 
-**Material coverage in 1.7.2** · The catalog lists 637 entries. Across supported bases, 563 have an action or preview, 56 support manual logging only and 18 are inactive. Some previews show candidates without verified odds.
+**Material coverage in 1.8.0** · The catalog lists 637 entries. Across supported bases, 563 have an action or preview, 56 support manual logging only and 18 are inactive. Some previews show candidates without verified odds.
 
-**通貨与材料覆盖范围** · 1.7.2 版共收录 637 项，跨底材有 563 项能操作或预览，56 项只支持手动记账，18 项停用。部分预览只列候选。点 **全部通貨** 可按类别、名称和效果查找。
+**通貨与材料覆盖范围** · 1.8.0 版共收录 637 项，跨底材有 563 项能操作或预览，56 项只支持手动记账，18 项停用。部分预览只列候选。点 **全部通貨** 可按类别、名称和效果查找。
 
 ### Keep or remove
 
