@@ -9,7 +9,7 @@
 Run **PSYPOE.exe** from a writable folder. The first launch needs internet access if WebView2 is missing. No GitHub account is required. Practice only changes your local copy of the item. Your in-game items and currency stay untouched.
 
 1. Hover over an item in game and press **Ctrl+Alt+C**. Switch to PSYPOE and press **Ctrl+V**. You can also paste an official Trade2 search URL or choose a new base.
-2. Check item level, modifiers and locks. Wrapped lines are grouped into one modifier. Use the advanced description to confirm any ambiguous sources.
+2. Check the item level, modifiers and locks. Hybrid rolls stay with their stats even when the lines change order. Use the advanced description to confirm ambiguous sources.
 3. Choose **Keep** or **Remove**. Leave goals empty to open slots. Use **Change to…** to pick a replacement on the same side or press **/** to find a new goal.
 
 ## Plan a route
@@ -29,6 +29,8 @@ For example, select Fire, Cold and Lightning Resistance, then choose **Any** if 
 In **Stash**, right-click an Omen to arm it. A red frame means it is active. Right-click currency and left-click the center item. Hold **Shift** to repeat, press **Esc** to put it down or hold **Alt** over the item for details. Start with a normal or exceptional base, or bring your current item from Plan.
 
 ## Special modifiers
+
+Search by material name in **Add goal**, or filter by Essence or Liquid Emotion to see outcomes on the current base. For example, search for Greater Essence of Battle on a Trap to find Accuracy Rating. A modifier shared with the regular pool counts only once.
 
 | Goal | Where to look |
 |---|---|

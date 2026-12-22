@@ -13,25 +13,31 @@ Paste a Path of Exile 2 item, choose your modifiers and compare crafting odds an
 - **Compare costs** using the bill for materials and Trade for finished items.
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.9.7 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.7)
+## [v1.9.8 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.8)
 
-Plan for increased Minion Cooldown Recovery Rate on rings using an Altered Collarbone.
+Use a Greater Essence of Battle on a Trap for 237–346 Accuracy Rating.
 
 <details>
 <summary>More changes</summary>
 
-### Modifier sources
+### Material effects
 
-- All 36 Altered Collarbone outcomes on rings, belts and amulets can now be set as goals.
-- For 34 identical effects, keep the birth craft if present or try Desecration if missing.
-- Pick the two Offering effect ranges separately.
+- Concentrated Liquid Fear and its Ancient version now grant Critical Damage Bonus.
+- Liquid Despair and its Ancient version grant Ailment Magnitude on Emeralds and Skill Effect Duration on Sapphires.
+- Ancient Potent Liquid Melancholy upgrades radius to Large and reduces the effect of Small Passives in radius by 25%.
+- Swift Alloy is no longer offered for belts, and existing items keep their old modifiers.
 
-### Planning and simulation
+### Search and planning
 
-- Find bones by modifier and set goals from the materials catalog, weights table or simulator pool.
-- Reveal an existing Altered Collarbone slot without charging for a second bone.
-- See why Essence of the Breach and Bloodforging goals conflict.
-- Planning and simulation now use the same reveal pool, with unverified weights kept behind the estimates option.
+- Search goals by material name to see outcomes on the current base.
+- Find shared modifiers under regular rolls or their material source without counting them twice.
+- Essences of Enhancement and Battle now show only the applicable effect for each base.
+
+### Import and trade
+
+- More Chinese labels are recognized, and hybrid rolls stay with their stats when lines wrap or change order.
+- Time-Lost Jewels show the Notable Passive condition, and trade searches prefer dedicated Desecrated filters.
+- The helmet Bloodmark now distinguishes reduced and increased Curse Skill duration.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->
