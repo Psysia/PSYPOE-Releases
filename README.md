@@ -9,75 +9,22 @@ Paste your gear or a Trade2 search. Keep the mods you care about, compare two ro
 粘贴游戏里的裝備或市集搜索链接，标出要保留的詞綴，比较两条路线。自己试做几步，看看花了多少，再带着结果回到规划，或查查直接买成品要多少钱。
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.9.0 · 更新说明 / Patch notes](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.0)
+## [v1.9.1 · 更新说明 / Patch notes](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.1)
 
-- 右键拿取「通貨」，左键点中央「裝備」，按住 Shift 可连用。
-- 直接在池内切换任一、全部或至少命中几条。
-- 规划、工作台和真实模式都能选择卓越「品質」或额外「增幅槽位」。
-- 计入已有命中时会扣除这次被移除的「詞綴」。
+- 修复真实模式拿取或连续使用「通貨」时「裝備」和整页材料图标短暂闪烁的问题。
 
 <details>
 <summary>展开全部更新条目 · All changes in Chinese and English</summary>
 
-### 新增 · 真实模式
-
-- 右键拿取「通貨」，左键点中央「裝備」，按住 Shift 可连用。
-- 拿取后小图标跟随指针，悬停「裝備」按 Alt 查看详情。
-- 从规划带入现有裝備，或直接选择白裝底材。
-- 「祭祀」「深淵」「探險」「裂痕」等材料分开摆放。
-- 「通貨」页新增两排共 14 格自定义快捷栏。
-- 激活的「預兆」显示红框，使用配套「通貨」时才消耗。
-- 「靈魂之井」支持揭露、重骰和连续选择「褻瀆詞綴」。
-- 重开「靈魂之井」会保留本轮选项。
-
-### 新增 · 詞綴池与规划
-
-- 直接在池内切换任一、全部或至少命中几条。
-- 用 Shift 连选，或一键勾选全部筛选结果。
-- 「比通貨」按命中率或材料费列出前三种组合。
-- 「分布與目標」可查看命中条数分布并套用到规划。
-
-### 优化
-
-- 规划、工作台和真实模式都能选择卓越「品質」或额外「增幅槽位」。
-- 连续试算按每一抽的剩余空位和互斥关系重算概率。
-- 模拟记录显示本次多选命中数。
-
 ### 修复
 
-- 计入已有命中时会扣除这次被移除的「詞綴」。
-- 「深淵迴響之兆」只在重骰后计入费用。
-- 修正简体中文界面个别选择提示的重复用字。
-
-### New · Stash
-
-- Right-click currency and click the center item, holding Shift to repeat.
-- A small icon follows the cursor, and Alt shows item details on hover.
-- Bring an item from Plan or start with a normal base.
-- Explore separate tabs for Ritual, Abyss, Expedition, Breach and more.
-- Customize 14 shortcuts below the main currency grid.
-- Active Omens glow red until a matching action consumes them.
-- Reveal, reroll and choose Desecrated modifiers at the Well of Souls.
-- Reopening the Well keeps the current choices.
-
-### New · Modifier pool and planning
-
-- Switch between Any, All and At least directly in the pool.
-- Shift-click a range or select every filtered result at once.
-- Compare the top three recipes by chance or material cost.
-- Open Breakdown to see the hit distribution and apply goals to Plan.
-
-### Improvements
-
-- Select exceptional quality or an extra augment socket in all three views.
-- Multi-roll forecasts recalculate open slots and exclusions after each draw.
-- Roll history shows how many of your picks matched.
+- 修复真实模式拿取或连续使用「通貨」时「裝備」和整页材料图标短暂闪烁的问题。
+- 切换仓库页和搜索材料时，中央「裝備」图标保持显示。
 
 ### Fixes
 
-- Removed modifiers no longer count toward retained hits.
-- The cost of an Omen of Abyssal Echoes only applies after a reroll.
-- Fixed duplicated wording in Simplified Chinese selection prompts.
+- Fixed a flash of placeholder icons when picking up currency or using it repeatedly in the Stash.
+- The center item stays visible when switching stash tabs or searching for materials.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->
