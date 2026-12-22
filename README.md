@@ -8,7 +8,7 @@ Paste your gear or a Trade2 search. Keep the mods you care about, compare two ro
 
 粘贴游戏里的裝備或市集搜索链接，标出要保留的詞綴，比较两条路线。自己试做几步，看看花了多少，再带着结果回到规划，或查查直接买成品要多少钱。
 
-![PSYPOE 1.7.2 planner with prefix and suffix capacity, currency odds and a rare item preview](images/plan-17.png)
+![PSYPOE 1.8.2 planner with the shared toolbar, modifier list, item preview and budget](images/plan-182.png)
 
 | [▶ English overview · 1 min 08 s](https://raw.githubusercontent.com/Psysia/PSYPOE-Releases/main/media/PSYPOE-Overview-EN.mp4) | [▶ 中文介绍 · 1 分 18 秒](https://raw.githubusercontent.com/Psysia/PSYPOE-Releases/main/media/PSYPOE-Overview-ZH.mp4) |
 |:---:|:---:|
@@ -23,11 +23,32 @@ Paste your gear or a Trade2 search. Keep the mods you care about, compare two ro
 
 ### Neon · 霓虹皮肤
 
-**Classic stays the default.** In 1.8.1, choose **Preferences → Interface skin → Neon** and save. The bench shows 18 orbs beside the open modifier pool. Compatible omens fill the available space. Flick a material strip to scroll and press again to stop.
+**Neon is the default in 1.8.2.** Your saved skin is preserved. Change it in **Preferences → Interface skin**. Both skins use the same toolbar. Choose **Craft** to try a roll, then **Plan** to continue with the result.
 
-**默认仍是经典界面。** 在 1.8.1 版中，选 **偏好設定 → 介面樣式 → 霓虹 → 儲存偏好**，随时可切回「經典」。做装台把 18 种常规通貨排成 6 列 3 行，下方平铺兼容的「預兆」，右侧展开詞綴池。横向轻甩材料栏，松手后会减速滑行，再按一下就能停住。
+**霓虹现为默认皮肤。** 已保存的皮肤选择会保留，可在 **偏好設定 → 介面樣式** 切换。两套皮肤共用经典顶栏。点「模擬做裝」试做，再点「返回規劃」带回结果。
 
-![PSYPOE 1.8.1 Neon bench with the in-game item card, compact currency grid, omens and modifier pool](images/neon-18.png)
+The bench keeps the modifier pool open. Orbs and Omens use the same six-column grid. Open **Bill** next to the tracked totals and **Trade** beside the current item.
+
+做装台右侧展开詞綴池。「通貨」和「預兆」每行六格，悬停可查看完整效果。记账金额旁可打开「帳單」，当前裝備旁可打开「市集搜尋」。
+
+![PSYPOE 1.8.2 Neon bench with the item, compact orbs, omens and open modifier pool](images/neon-18.png)
+
+**Targeted materials** · Select a Bloodvial to preview an eligible suffix and its equal-weight estimates. Choose a modifier below the material or press **Use** to choose. The only eligible target is selected automatically.
+
+**指定詞綴**　选中血瓶，右侧立即预览一个可选後綴对应的候选池。权重为等权估算。可以在材料下方点选，也可以按「使用」后选择。只有一条可选时会自动选中。
+
+<details>
+<summary>Bloodvial example · 查看血瓶的後綴选择和权重</summary>
+
+![Choose a suffix and review the estimated Bloodvial pool](images/blood-182.png)
+
+</details>
+
+**Planning a conversion** · On the sample boots below, the last suffix has a 1.87% chance to roll T1 Cold Resistance directly. T1 Fire and Lightning add 3.73% via Chilling Flux. The full route reaches 5.60%. Only conversion branches pay for Flux. These odds depend on the item and available materials.
+
+**自动转抗**　图中的长靴只剩一个後綴空位，限定使用「崇高石」与「冰寒熔劑」。直接命中 T1 冰抗的概率为 1.87%，先出 T1 火抗或雷抗再转冰的分支合计 3.73%，整条路线达标率为 5.60%。只有转抗分支计算「熔劑」费用。更换底材、保护项或可用材料后会重新计算。
+
+![Direct T1 Cold versus rolling Fire or Lightning and using Chilling Flux](images/flux-182.png)
 
 **Resistance conversion.** Mark a resistance suffix **Remove**, then open **Change to…**. The Flux shortcuts show the chance to convert that particular suffix and the risk to kept modifiers. An equipped Serle’s Triumph gives the example boots a fourth suffix.
 
@@ -41,6 +62,8 @@ Paste your gear or a Trade2 search. Keep the mods you care about, compare two ro
 </details>
 
 ### Classic · 经典界面
+
+![PSYPOE 1.7.2 planner with prefix and suffix capacity, currency odds and a rare item preview](images/plan-17.png)
 
 The Classic screenshots use PSYPOE 1.7.2. All examples use sample prices. The videos show an earlier version.
 
@@ -102,9 +125,9 @@ Choose **Vaal ×2**. After the first corruption, select an Architect’s Orb to 
 
 ![Estimated double corruption branches and the enchantment pool](images/double-17.png)
 
-**Material coverage in 1.8.1** · The catalog lists 637 entries. Across supported bases, 563 have an action or preview, 56 support manual logging only and 18 are inactive. Some previews show candidates without verified odds.
+**Material coverage in 1.8.2** · The catalog lists 637 entries. Across supported bases, 563 have an action or preview, 56 support manual logging only and 18 are inactive. Some previews show candidates without verified odds.
 
-**通貨与材料覆盖范围** · 1.8.1 版共收录 637 项，跨底材有 563 项能操作或预览，56 项只支持手动记账，18 项停用。部分预览只列候选。点 **全部通貨** 可按类别、名称和效果查找。
+**通貨与材料覆盖范围** · 1.8.2 版共收录 637 项，跨底材有 563 项能操作或预览，56 项只支持手动记账，18 项停用。部分预览只列候选。点 **全部通貨** 可按类别、名称和效果查找。
 
 ### Keep or remove
 
