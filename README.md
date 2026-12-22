@@ -23,11 +23,22 @@ Paste your gear or a Trade2 search. Keep the mods you care about, compare two ro
 
 ### Neon · 霓虹皮肤
 
-**Classic stays the default.** In 1.8.0, choose **Preferences → Interface skin → Neon** and save. The bench shows 18 orbs beside the open modifier pool. Flick a material strip to scroll and press again to stop.
+**Classic stays the default.** In 1.8.1, choose **Preferences → Interface skin → Neon** and save. The bench shows 18 orbs beside the open modifier pool. Compatible omens fill the available space. Flick a material strip to scroll and press again to stop.
 
-**默认仍是经典界面。** 在 1.8.0 版中，选 **偏好設定 → 介面樣式 → 霓虹 → 儲存偏好**，随时可切回「經典」。做装台把 18 种常规通貨排成 6 列 3 行，右侧展开詞綴池。横向轻甩材料栏，松手后会减速滑行，再按一下就能停住。
+**默认仍是经典界面。** 在 1.8.1 版中，选 **偏好設定 → 介面樣式 → 霓虹 → 儲存偏好**，随时可切回「經典」。做装台把 18 种常规通貨排成 6 列 3 行，下方平铺兼容的「預兆」，右侧展开詞綴池。横向轻甩材料栏，松手后会减速滑行，再按一下就能停住。
 
-![PSYPOE 1.8.0 Neon bench with the in-game item card, compact currency grid, omens and modifier pool](images/neon-18.png)
+![PSYPOE 1.8.1 Neon bench with the in-game item card, compact currency grid, omens and modifier pool](images/neon-18.png)
+
+**Resistance conversion.** Mark a resistance suffix **Remove**, then open **Change to…**. The Flux shortcuts show the chance to convert that particular suffix and the risk to kept modifiers. An equipped Serle’s Triumph gives the example boots a fourth suffix.
+
+**转抗**　把抗性後綴标为「移除」，点「改成…」查看「熔劑」能转出的目标、抽中这条的概率和误删风险。下图的长靴已镶嵌「瑟雷的凱旋」，有 4 条後綴。
+
+<details>
+<summary>Seven-mod example · 查看七条詞綴转抗示例</summary>
+
+![Seven modifiers with one locked cold resistance and one fire resistance changing to lightning](images/seven-18.png)
+
+</details>
 
 ### Classic · 经典界面
 
@@ -91,9 +102,9 @@ Choose **Vaal ×2**. After the first corruption, select an Architect’s Orb to 
 
 ![Estimated double corruption branches and the enchantment pool](images/double-17.png)
 
-**Material coverage in 1.8.0** · The catalog lists 637 entries. Across supported bases, 563 have an action or preview, 56 support manual logging only and 18 are inactive. Some previews show candidates without verified odds.
+**Material coverage in 1.8.1** · The catalog lists 637 entries. Across supported bases, 563 have an action or preview, 56 support manual logging only and 18 are inactive. Some previews show candidates without verified odds.
 
-**通貨与材料覆盖范围** · 1.8.0 版共收录 637 项，跨底材有 563 项能操作或预览，56 项只支持手动记账，18 项停用。部分预览只列候选。点 **全部通貨** 可按类别、名称和效果查找。
+**通貨与材料覆盖范围** · 1.8.1 版共收录 637 项，跨底材有 563 项能操作或预览，56 项只支持手动记账，18 项停用。部分预览只列候选。点 **全部通貨** 可按类别、名称和效果查找。
 
 ### Keep or remove
 
