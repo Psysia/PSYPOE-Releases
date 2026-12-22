@@ -8,7 +8,81 @@ Paste your gear or a Trade2 search. Keep the mods you care about, compare two ro
 
 粘贴游戏里的裝備或市集搜索链接，标出要保留的詞綴，比较两条路线。自己试做几步，看看花了多少，再带着结果回到规划，或查查直接买成品要多少钱。
 
-![PSYPOE 1.8.2 planner with the shared toolbar, modifier list, item preview and budget](images/plan-182.png)
+<!-- PSYPOE-CHANGES-BEGIN -->
+## [v1.9.0 · 更新说明 / Patch notes](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.0)
+
+- 右键拿取「通貨」，左键点中央「裝備」，按住 Shift 可连用。
+- 直接在池内切换任一、全部或至少命中几条。
+- 规划、工作台和真实模式都能选择卓越「品質」或额外「增幅槽位」。
+- 计入已有命中时会扣除这次被移除的「詞綴」。
+
+<details>
+<summary>展开全部更新条目 · All changes in Chinese and English</summary>
+
+### 新增 · 真实模式
+
+- 右键拿取「通貨」，左键点中央「裝備」，按住 Shift 可连用。
+- 拿取后小图标跟随指针，悬停「裝備」按 Alt 查看详情。
+- 从规划带入现有裝備，或直接选择白裝底材。
+- 「祭祀」「深淵」「探險」「裂痕」等材料分开摆放。
+- 「通貨」页新增两排共 14 格自定义快捷栏。
+- 激活的「預兆」显示红框，使用配套「通貨」时才消耗。
+- 「靈魂之井」支持揭露、重骰和连续选择「褻瀆詞綴」。
+- 重开「靈魂之井」会保留本轮选项。
+
+### 新增 · 詞綴池与规划
+
+- 直接在池内切换任一、全部或至少命中几条。
+- 用 Shift 连选，或一键勾选全部筛选结果。
+- 「比通貨」按命中率或材料费列出前三种组合。
+- 「分布與目標」可查看命中条数分布并套用到规划。
+
+### 优化
+
+- 规划、工作台和真实模式都能选择卓越「品質」或额外「增幅槽位」。
+- 连续试算按每一抽的剩余空位和互斥关系重算概率。
+- 模拟记录显示本次多选命中数。
+
+### 修复
+
+- 计入已有命中时会扣除这次被移除的「詞綴」。
+- 「深淵迴響之兆」只在重骰后计入费用。
+- 修正简体中文界面个别选择提示的重复用字。
+
+### New · Stash
+
+- Right-click currency and click the center item, holding Shift to repeat.
+- A small icon follows the cursor, and Alt shows item details on hover.
+- Bring an item from Plan or start with a normal base.
+- Explore separate tabs for Ritual, Abyss, Expedition, Breach and more.
+- Customize 14 shortcuts below the main currency grid.
+- Active Omens glow red until a matching action consumes them.
+- Reveal, reroll and choose Desecrated modifiers at the Well of Souls.
+- Reopening the Well keeps the current choices.
+
+### New · Modifier pool and planning
+
+- Switch between Any, All and At least directly in the pool.
+- Shift-click a range or select every filtered result at once.
+- Compare the top three recipes by chance or material cost.
+- Open Breakdown to see the hit distribution and apply goals to Plan.
+
+### Improvements
+
+- Select exceptional quality or an extra augment socket in all three views.
+- Multi-roll forecasts recalculate open slots and exclusions after each draw.
+- Roll history shows how many of your picks matched.
+
+### Fixes
+
+- Removed modifiers no longer count toward retained hits.
+- The cost of an Omen of Abyssal Echoes only applies after a reroll.
+- Fixed duplicated wording in Simplified Chinese selection prompts.
+
+</details>
+<!-- PSYPOE-CHANGES-END -->
+
+![PSYPOE 1.9.0 · An active Omen, the current item tooltip and the modifier pool](images/stash-190.png)
 
 | [▶ English overview · 1 min 08 s](https://raw.githubusercontent.com/Psysia/PSYPOE-Releases/main/media/PSYPOE-Overview-EN.mp4) | [▶ 中文介绍 · 1 分 18 秒](https://raw.githubusercontent.com/Psysia/PSYPOE-Releases/main/media/PSYPOE-Overview-ZH.mp4) |
 |:---:|:---:|
@@ -23,6 +97,8 @@ Paste your gear or a Trade2 search. Keep the mods you care about, compare two ro
 
 ### Neon · 霓虹皮肤
 
+![Plan · shared toolbar, modifier list, item preview and budget](images/plan-182.png)
+
 **Neon is the default.** Your saved skin is preserved. Change it in **Preferences → Interface skin**. Both skins use the same toolbar. Choose **Craft** to try a roll, then **Plan** to continue with the result.
 
 **霓虹现为默认皮肤。** 已保存的皮肤选择会保留，可在 **偏好設定 → 介面樣式** 切换。两套皮肤共用经典顶栏。点「模擬做裝」试做，再点「返回規劃」带回结果。
@@ -31,11 +107,38 @@ The bench keeps the modifier pool open. Tags wrap below each modifier, even in n
 
 做装台右侧展开詞綴池。标签默认显示在各条詞綴下方，窗口较窄时自动换行。「通貨」和「預兆」每行六格，悬停可查看完整效果。记账金额旁可打开「帳單」，当前裝備旁可打开「市集搜尋」。
 
-**Pool multi-select** · Turn on **Multi-select** and click any rows to see the chance of hitting at least one of those exact tiers. Search, filters and sorting keep your choices. Open **Currency odds** to compare compatible rolls. Your goals and bill stay unchanged while you compare.
+### 真实模式 · Stash
 
-**池内多选** · 打开「多選」，直接点选几行，右上角就会显示至少命中一条的概率。搜索、筛选和排序都会保留勾选。再点「通貨命中率」即可比较适用的通貨。试算不会改动目标或账单。
+在规划中点「帶入真實模式」沿用当前「裝備」和目标。也可以进「模擬做裝 → 真實模式 → 選白裝底材」，从普通白裝或「卓越」底材开始。三处底材图鉴都能选「卓越 · 品質」或「卓越 · 額外增幅槽位」。
 
-![PSYPOE 1.8.3 showing three selected cold damage tiers, visible tags and a combined 0.78% chance](images/pool-183.png)
+右键激活「預兆」后会亮起红框。右键拿取「通貨」，左键点仓库中央的「裝備」。悬停看属性，按 Alt 查看详情。按住 Shift 连点可重复使用，消耗「預兆」或遇到需要选择的步骤时会停下。Esc 放下，Ctrl+Z 撤销。用「自訂」调整主「通貨」页下方的 14 个快捷格。
+
+Choose **Craft in stash** to bring in your current gear and goals. To start over, choose **Craft → Stash → Normal base**, including exceptional bases. Right-click an Omen to activate it, right-click currency, then click the center item. Hold Shift for repeated clicks. Hover with Alt for details. Press Esc to put down the currency. Edit the 14 shortcuts below Currency.
+
+<details>
+<summary>深淵与靈魂之井 · Abyss and the Well of Souls</summary>
+
+这双手套在「深淵」页激活了「左旋死靈術之兆」和「深淵迴響之兆」。使用「古老的肋骨」后点「揭露」，按 1–3 选择，再确认。没重骰就不会消耗「深淵迴響之兆」。临时关闭可在同一件「裝備」上继续本轮。特殊权重为估算。
+
+On these gloves, activate Sinistral Necromancy and Abyssal Echoes, then apply an Ancient Rib. Reveal, press 1–3 to select and confirm. Closing the Well preserves the choices for this item during the session. Only a reroll uses Echoes. Special pool weights are estimates.
+
+![Abyss tab · bone groups, active Omens and the first reveal estimate](images/abyss-190.png)
+
+![Well of Souls · one option selected with optional reroll priced separately](images/well-190.png)
+
+</details>
+
+### 池内多选 · Modifier pool
+
+打开「多選」，直接勾选想要的「詞綴」。比如两个「後綴」空位里只求一条抗性，勾选可接受的抗性和階級，选「任一命中」并试算两次。两条都要抗性，改成「至少 2 條」。要每个勾选的词族同时出现，选「全部命中」。同一条的不同階級只占一个命中。
+
+Shift 可连选，搜索后可全选结果。「比通貨」列出同抽数下的前三种组合。「分布與目標」显示每种命中条数的概率。图中选了三条 T1，要求两抽至少命中两条。点组合只会切换预览，按一次「使用」只执行一次。
+
+Enable **Multi-select** in the pool and switch between **Any**, **All** and **At least**. Different tiers of one mod count once. Shift-click a range or select the filtered results. **Compare** previews three recipes at the same roll count. **Breakdown** shows the distribution and can send compatible goals to Plan. The example requires two of three T1 picks in two rolls.
+
+![Two of three selected modifiers, a two-use forecast and three alternative recipes](images/pool-190.png)
+
+### 指定加工与抗性转换 · Targeting and conversion
 
 **Targeted materials** · Select a Bloodvial to preview an eligible suffix and its equal-weight estimates. Choose a modifier below the material or press **Use** to choose. The only eligible target is selected automatically.
 
@@ -89,7 +192,7 @@ Try the six-mod boots in **F1**. Select a Chaos Orb and preview the branch that 
 
 ### Compare currency odds
 
-Open **Currency odds** from the planner or bench. These item level 82 boots have three prefixes and a Dexterity suffix, leaving two suffix slots open. Choose fire, cold and lightning resistance at T3 or better. Choose **Any one** if a single match is enough, or **At least 2** if both rolls must match.
+Open **Currency odds** from the planner or bench. These item level 82 boots have three prefixes and a Dexterity suffix, leaving two suffix slots open. Choose fire, cold and lightning resistance at T3 or better. Choose **Any** if a single match is enough, or **At least 2** if both rolls must match.
 
 这双物品等級 82 的「龍鱗長靴」已有一条「敏捷」，还有两个「後綴」空位。打开「通貨命中率」，勾选 T3 以上的「火焰抗性」「冰冷抗性」「閃電抗性」。只要一条就选「任一命中」，两条都要就选「至少 2 條」。
 
@@ -129,9 +232,9 @@ Choose **Vaal ×2**. After the first corruption, select an Architect’s Orb to 
 
 ![Estimated double corruption branches and the enchantment pool](images/double-17.png)
 
-**Material coverage in 1.8.3** · The catalog lists 637 entries. Across supported bases, 563 have an action or preview, 56 support manual logging only and 18 are inactive. Some previews show candidates without verified odds.
+**Material coverage in 1.9.0** · The catalog lists 637 entries. Across supported bases, 563 have an action or preview, 56 support manual logging only and 18 are inactive. Some previews show candidates without verified odds.
 
-**通貨与材料覆盖范围** · 1.8.3 版共收录 637 项，跨底材有 563 项能操作或预览，56 项只支持手动记账，18 项停用。部分预览只列候选。点 **全部通貨** 可按类别、名称和效果查找。
+**通貨与材料覆盖范围** · 1.9.0 版共收录 637 项，跨底材有 563 项能操作或预览，56 项只支持手动记账，18 项停用。部分预览只列候选。点 **全部通貨** 可按类别、名称和效果查找。
 
 ### Keep or remove
 
@@ -254,10 +357,10 @@ One chosen core among six eligible modifiers has a **16.67%** chance to fracture
 
 ![选择三种 T3 以上抗性，查看连抽两条的命中分布和材料费](images/odds-zh.png)
 
-在「目標詞綴」旁或「模擬做裝」里点「通貨命中率」。以空出两个後綴的位置为例，先点「清空」，再点「＋ 火、冰、雷抗性」。接受任一条时选「任一命中」，两条都要就选「至少 2 條」。选择「連抽兩條」可以对比各档「崇高石」与「預兆」，每行显示恰好命中 0、1、2 条的概率和材料费。第二抽会排除首抽已占用的群组，重新计算权重。
+在「目標詞綴」旁或「模擬做裝」里点「通貨命中率」。以空出两个後綴的位置为例，先点「清空」，再点「＋ 火、冰、雷抗性」。接受任一条时选「任一命中」，两条都要就选「至少 2 條」。选择「連抽 2 條」可以对比各档「崇高石」与「預兆」，每行显示恰好命中 0、1、2 条的概率和材料费。第二抽会排除首抽已占用的群组，重新计算权重。
 
-- 只比较当前裝備上可用的操作。「單次」包括各档「蛻變石」「增幅石」「富豪石」「崇高石」「混沌石」，以及能命中的已核对「精髓」或抗性转换。新命中按整池加权，搜索只控制候选列表。涉及「混沌石」时按每个移除分支加权。可在此窗口临时显示误删风险，不会修改制作保护设置。
-- 直接试算不含「點金石」四抽、催化倍率和未核实的特殊池。查不到权重的结果不当成 0%。材料费按本次操作计算，未计重试或重做。模拟和规划都不能保证游戏中的实际结果。
+- 只比较当前裝備上可用的操作。「單抽」包括各档「蛻變石」「增幅石」「富豪石」「崇高石」「混沌石」，以及能命中的已核对「精髓」或抗性转换。新命中按整池加权，搜索只控制候选列表。涉及「混沌石」时按每个移除分支加权。可在此窗口临时显示误删风险，不会修改制作保护设置。
+- 「點金石」可试算四抽。已有匹配「催化劑」且「品質」为 20% 或 40% 的飾品，开启特殊试算后可比较「催化喜悅之兆」。特殊池只在可验证的范围内展示估算。查不到权重的结果不当成 0%。材料费按本次操作计算，未计重试或重做。模拟和规划都不能保证游戏中的实际结果。
 - 点「套用目標並規劃」会替换当前目标，沿用原裝備和保留标记，按成品达标条件计算整条路线。任选可选最多 12 个互不冲突的常规候选，最多要求命中 7 条，仍受实际前綴、後綴容量限制。工坊默认接受所选階級或更高階級，勾「限此階」可只接受该階級。已有命中计入目标，达到门槛即可停手。要试固定顺序，请使用全部必需的目标。
 - 「比較起手」可查看第一步不同通貨对后续整条路线的影响。切换到「模擬做裝」后，每次操作都可以打开「通貨命中率」重新比较。
 
@@ -274,7 +377,7 @@ One chosen core among six eligible modifiers has a **16.67%** chance to fracture
 ### 从游戏内导入
 
 1. 在游戏中指向普通、魔法或稀有装备，按 **Ctrl+C**，切回 PSYPOE 按 **Ctrl+V**。核对底材、物品等級、实际数值与「破裂詞綴」。遇到重名或多个可能来源时，可尝试 **Ctrl+Alt+C** 的详细文本，也可以逐条选择。想先试手，可按 **F1** 载入「匕首」、满六条或「卡特拉的愁悵」范例。
-2. 选择「保留」或「移除」。没设目标时只移除，不补空位。「不限」在「批次調整 → 進階設定」中。点「改成…」会限定同侧，前綴只显示前綴，後綴只显示後綴。原有同族存在更高階时，会先定位到等級允许的最高階。默认避开可能误删保留项的操作。若要尝试带风险的路线，可在「製作設定」中启用并查看误删概率。已锁定的「破裂詞綴」无法换掉。
+2. 选择「保留」或「移除」。没设目标时只移除，不补空位。「不限」在「批次調整 → 進階設定」中。点「改成…」会限定同侧，前綴只显示前綴，後綴只显示後綴。原有同族存在更高階时，会先定位到等級允许的最高階。默认避开可能误删保留项的操作。若要尝试带风险的路线，可在「製作設定」中启用并查看误删概率。已锁定的「破裂詞綴」无法移除。
 3. 按 **/** 搜索名称、ID、階級和标签，可以同时选中「火焰」「閃電」「異常狀態」等多个标签，筛选会取交集。默认接受更高階，勾选「限此階」可限定目标。被标记为「移除」的旧詞綴需要消失。
 4. 在目标下方的「製作路線」对比「成功率最高」和「成本最低」。点步骤中的图标查通貨用途、价格和限制。点步骤名称或「分支圖」查看各个结果、权重和概率，选中游戏里的实际结果。一次消耗产生的多个结果会分开展示，费用只收一次。步骤不完整或误删保留项时，重新贴上真实装备再规划。
 5. 在右侧切换「原裝」与「成品」。绿色数值来自导入，蓝绿色数值来自预览，可以切换上下限和中间值。放大后可查看各条标签。用「成品加工」估算额外材料，用「材料清單」导出分支步骤、平均用量与实际消耗。
