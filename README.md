@@ -4,65 +4,46 @@
 
 **[Download PSYPOE.exe · 下载轻量版](https://github.com/Psysia/PSYPOE-Releases/releases/latest/download/PSYPOE.exe)**　·　[Release notes](https://github.com/Psysia/PSYPOE-Releases/releases/latest)　·　[English guide](#english)　·　[中文指南](#第一次使用)　·　[Credits](NOTICES.md)
 
+**下载慢？** 1.9.4 起，打开桌面版按 **F1 → 下载加速**。默认直连 GitHub，开启后自动换线。第三方可见 IP 和公开下载网址，免费线路的速度和可用性会变化。
+
+**Slow downloads?** In the desktop app, press **F1 → Download acceleration**. GitHub is the default. Opting in lets the app switch routes automatically. Relays see your IP and the public URL. Availability varies.
+
 Paste your gear or a Trade2 search. Keep the mods you care about, compare two routes, then try a roll and see what it cost. Return to the planner with the result or check what a matching item sells for.
 
 粘贴游戏里的裝備或市集搜索链接，标出要保留的詞綴，比较两条路线。自己试做几步，看看花了多少，再带着结果回到规划，或查查直接买成品要多少钱。
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.9.3 · 更新说明 / Patch notes](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.3)
+## [v1.9.4 · 更新说明 / Patch notes](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.4)
 
-- 在真实模式或工作台使用骨头后，绿色密文会占住一格，可以继续做装。
-- 粘贴明确标注为未揭露的「褻瀆詞綴」时可确认来源，也可以手动补录。
-- 「鮮血標記」和「熔爐標記」可选「先標記」或直接「重鑄」。
+- 在偏好设置或按 F1 打开的快速入门中可开启下载加速，默认直连 GitHub。
+- 更新面板会显示当前线路和第三方能看到的信息。
 
 <details>
 <summary>展开全部更新条目 · All changes in Chinese and English</summary>
 
-### 褻瀆占位
+### 下载加速
 
-- 在真实模式或工作台使用骨头后，绿色密文会占住一格，可以继续做装。
-- 已占位的「裝備」可以保存、导出、重新导入或转回规划。
-- 准备选「詞綴」时再打开「靈魂之井」，按当时的装备重算候选。
-- 使用骨头时结算材料与满词替换，揭露时不会重复扣费。
-- 「深淵迴響之兆」可在揭露前启用，确认时只结算实际重骰次数。
+- 在偏好设置或按 F1 打开的快速入门中可开启下载加速，默认直连 GitHub。
+- 开启后，检查更新会同时比较 GitHub 和两条免费加速线路。
+- 下载卡住或文件校验失败时，工坊会丢弃本次文件并自动换线。
 
-### 录入与规划
+### 更新提示
 
-- 粘贴明确标注为未揭露的「褻瀆詞綴」时可确认来源，也可以手动补录。
-- 骨头选「不清楚」时默认按最低可用阶级估算，揭露前可以更正。
-- 未揭露的「褻瀆詞綴」计入「破裂石」的四条门槛，且不会被选中。
-- 开启特殊池估算后，规划可用已占位的「詞綴」完成同侧最后一个目标。
-- 规划「褻瀆」时，只有首轮未命中且选择重骰的分支才计入重骰费用。
+- 更新面板会显示当前线路和第三方能看到的信息。
+- 仅收到镜像回复时，工坊会提醒你检查结果来自镜像。
+- 所有线路都使用同一套签名和文件校验。
 
-### 標記与重鑄
+### Download acceleration
 
-- 「鮮血標記」和「熔爐標記」可选「先標記」或直接「重鑄」。
-- 一件装备可保留一个「鮮血標記」和多个「熔爐標記」。
-- 「重鑄台」一次结算所有标记，保留未揭露的「褻瀆詞綴」。
-- 占位、揭露、标记和「重鑄」都可以分别撤销。
+- Turn on download acceleration in Preferences or Quick start, or keep the default direct GitHub connection.
+- When enabled, the app checks GitHub and two free relays in parallel.
+- If a download stalls or fails verification, the app discards the file and tries another route.
 
-### Deferred Desecration
+### Update details
 
-- Using a bone leaves a green, occupied slot so you can keep crafting in Stash or Workbench mode.
-- Save, export, import or return to planning with the unrevealed slot intact.
-- Open the Well of Souls when ready to roll options against the current item.
-- Bones and full-item replacements settle immediately, with no second charge on reveal.
-- Arm Omen of Abyssal Echoes before revealing and pay only for rerolls used on confirmation.
-
-### Item entry and planning
-
-- Import explicitly labelled unrevealed Desecrated modifiers or add them manually.
-- Unknown bones default to the lowest eligible tier and can be corrected before revealing.
-- Unrevealed Desecrated modifiers count towards the four-modifier fracture requirement but cannot be fractured.
-- Enable special pool estimates to plan a paid reveal for the last goal on the occupied side.
-- Planning charges for an Echo only on branches that reroll after missing the first reveal.
-
-### Marks and reforging
-
-- Choose between marking first and immediate reforging for Bloodmarks and Forgemarks.
-- Keep one Bloodmark and multiple Forgemarks on the same item.
-- Resolve all pending marks at the Reforging Bench without revealing a reserved Desecrated modifier.
-- Undo slot placement, revealing, marking and reforging separately.
+- The update panel shows the current route and what third parties can see.
+- The app indicates when only mirrors replied to a check.
+- All routes use the same signature and file checks.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->
