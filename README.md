@@ -13,37 +13,45 @@ Paste your gear or a Trade2 search. Keep the mods you care about, compare two ro
 粘贴游戏里的裝備或市集搜索链接，标出要保留的詞綴，比较两条路线。自己试做几步，看看花了多少，再带着结果回到规划，或查查直接买成品要多少钱。
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.9.4 · 更新说明 / Patch notes](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.4)
+## [v1.9.5 · 更新说明 / Patch notes](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.5)
 
-- 在偏好设置或按 F1 打开的快速入门中可开启下载加速，默认直连 GitHub。
-- 更新面板会显示当前线路和第三方能看到的信息。
+- 补齐「戒指」和「腰帶」的 157 条生育专属「詞綴」，按部位和阶级统计。
+- 支持用繁中、简中和英文导入生育专属「詞綴」并在市集搜索。
 
 <details>
 <summary>展开全部更新条目 · All changes in Chinese and English</summary>
 
-### 下载加速
+### 創生之樹
 
-- 在偏好设置或按 F1 打开的快速入门中可开启下载加速，默认直连 GitHub。
-- 开启后，检查更新会同时比较 GitHub 和两条免费加速线路。
-- 下载卡住或文件校验失败时，工坊会丢弃本次文件并自动换线。
+- 补齐「戒指」和「腰帶」的 157 条生育专属「詞綴」，按部位和阶级统计。
+- 在「詞綴池」点「創生之樹」，可按「召喚物」「施法」或「工藝」查找。
+- 补齐 15 个节点可赋予「戒指」「腰帶」和「項鍊」的 35 条「工藝詞綴」。
+- 「生育限定」只作起手条件，普通「通貨」的命中率不包含这些条目。
+- 起手条件已满足且只需移除「詞綴」时，规划会保留空位。
+- 「戒指」的 6 阶「魔力回復率」保留原有权重，不重复计算。
 
-### 更新提示
+### 装备导入与市集
 
-- 更新面板会显示当前线路和第三方能看到的信息。
-- 仅收到镜像回复时，工坊会提醒你检查结果来自镜像。
-- 所有线路都使用同一套签名和文件校验。
+- 支持用繁中、简中和英文导入生育专属「詞綴」并在市集搜索。
+- 分开识别生育「工藝」和「褻瀆」，来源不明且效果重叠时可手动确认。
+- 修复「前綴」或「後綴」名称含有「符文」等字样时误判来源的问题。
+- 修复切换语言后部分「詞綴」的秒数与实际数值错位的问题。
 
-### Download acceleration
+### Genesis Tree
 
-- Turn on download acceleration in Preferences or Quick start, or keep the default direct GitHub connection.
-- When enabled, the app checks GitHub and two free relays in parallel.
-- If a download stalls or fails verification, the app discards the file and tries another route.
+- Added 157 birth-only modifier entries across rings and belts, counted by slot and tier.
+- Open Genesis Tree in the mod pool to browse Minion, Caster and Crafted modifiers.
+- Added 35 crafted modifiers granted at birth by 15 nodes for rings, belts and amulets.
+- Birth-only mods must be on the starting item and do not count toward regular currency odds.
+- Removal plans leave slots open when the only goals are birth requirements already met by the item.
+- All six mana regeneration tiers on rings keep their regular weights and count only once.
 
-### Update details
+### Imports and trade
 
-- The update panel shows the current route and what third parties can see.
-- The app indicates when only mirrors replied to a check.
-- All routes use the same signature and file checks.
+- Import birth-only mods in Traditional Chinese, Simplified Chinese or English and search for them on Trade.
+- Imports distinguish crafted and desecrated mods and ask for confirmation when both sources match.
+- Fixed imports that mistook words such as Rune in an affix name for the source of a modifier.
+- Fixed actual rolls getting mixed up with durations when switching languages.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->
