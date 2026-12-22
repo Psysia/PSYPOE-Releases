@@ -9,65 +9,60 @@ Paste your gear or a Trade2 search. Keep the mods you care about, compare two ro
 粘贴游戏里的裝備或市集搜索链接，标出要保留的詞綴，比较两条路线。自己试做几步，看看花了多少，再带着结果回到规划，或查查直接买成品要多少钱。
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.9.2 · 更新说明 / Patch notes](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.2)
+## [v1.9.3 · 更新说明 / Patch notes](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.3)
 
-- 真实模式和工作台都能在「通貨」区上方揭露、重骰和确认「褻瀆詞綴」。
-- 揭露时可同时搜索「詞綴」、查看权重和多选试算。
-- 「褻瀆」「已破裂」和「已工藝」现在有各自的来源色。
-- 修复用其他语言导入「裝備」时部分状态缺少对应颜色的问题。
+- 在真实模式或工作台使用骨头后，绿色密文会占住一格，可以继续做装。
+- 粘贴明确标注为未揭露的「褻瀆詞綴」时可确认来源，也可以手动补录。
+- 「鮮血標記」和「熔爐標記」可选「先標記」或直接「重鑄」。
 
 <details>
 <summary>展开全部更新条目 · All changes in Chinese and English</summary>
 
-### 靈魂之井
+### 褻瀆占位
 
-- 真实模式和工作台都能在「通貨」区上方揭露、重骰和确认「褻瀆詞綴」。
-- 悬停井中的「裝備」可查看绿色密文、原有属性和待选效果。
-- 暂时关闭后可回到同一轮继续选择，最终确认时才记账。
-- 「深淵迴響之兆」会标明本轮是否已重骰，连续揭露时按实际重骰次数计费。
+- 在真实模式或工作台使用骨头后，绿色密文会占住一格，可以继续做装。
+- 已占位的「裝備」可以保存、导出、重新导入或转回规划。
+- 准备选「詞綴」时再打开「靈魂之井」，按当时的装备重算候选。
+- 使用骨头时结算材料与满词替换，揭露时不会重复扣费。
+- 「深淵迴響之兆」可在揭露前启用，确认时只结算实际重骰次数。
 
-### 詞綴池
+### 录入与规划
 
-- 揭露时可同时搜索「詞綴」、查看权重和多选试算。
-- 点选候选项会定位到对应抽次，并排除先前已抽出的同类「詞綴」。
-- 窄窗口可在「靈魂之井」和「詞綴池」之间切换。
-- 连续揭露时可展开「已選」与「將移除」查看完整清单。
+- 粘贴明确标注为未揭露的「褻瀆詞綴」时可确认来源，也可以手动补录。
+- 骨头选「不清楚」时默认按最低可用阶级估算，揭露前可以更正。
+- 未揭露的「褻瀆詞綴」计入「破裂石」的四条门槛，且不会被选中。
+- 开启特殊池估算后，规划可用已占位的「詞綴」完成同侧最后一个目标。
+- 规划「褻瀆」时，只有首轮未命中且选择重骰的分支才计入重骰费用。
 
-### 裝備显示
+### 標記与重鑄
 
-- 「褻瀆」「已破裂」和「已工藝」现在有各自的来源色。
-- 「汙染」「聖化」和「複製」状态在预览与导出图片中使用不同颜色。
-- 使用「通貨」时装备格会按操作轻微亮起，保留原来的稀有度边框。
+- 「鮮血標記」和「熔爐標記」可选「先標記」或直接「重鑄」。
+- 一件装备可保留一个「鮮血標記」和多个「熔爐標記」。
+- 「重鑄台」一次结算所有标记，保留未揭露的「褻瀆詞綴」。
+- 占位、揭露、标记和「重鑄」都可以分别撤销。
 
-### 修复
+### Deferred Desecration
 
-- 修复用其他语言导入「裝備」时部分状态缺少对应颜色的问题。
-- 退出「只看已選」后，在井旁重新点选会准确勾选当前行。
+- Using a bone leaves a green, occupied slot so you can keep crafting in Stash or Workbench mode.
+- Save, export, import or return to planning with the unrevealed slot intact.
+- Open the Well of Souls when ready to roll options against the current item.
+- Bones and full-item replacements settle immediately, with no second charge on reveal.
+- Arm Omen of Abyssal Echoes before revealing and pay only for rerolls used on confirmation.
 
-### Well of Souls
+### Item entry and planning
 
-- Reveal, reroll and confirm Desecrated modifiers over the materials in both Stash and Workbench modes.
-- Hover over the item in the Well to see its green glyphs, existing stats and selected option.
-- Reopen the Well to resume the same reveal and pay only on final confirmation.
-- Omen of Abyssal Echoes shows whether you rerolled this round and tracks each reroll across consecutive reveals.
+- Import explicitly labelled unrevealed Desecrated modifiers or add them manually.
+- Unknown bones default to the lowest eligible tier and can be corrected before revealing.
+- Unrevealed Desecrated modifiers count towards the four-modifier fracture requirement but cannot be fractured.
+- Enable special pool estimates to plan a paid reveal for the last goal on the occupied side.
+- Planning charges for an Echo only on branches that reroll after missing the first reveal.
 
-### Modifier pool
+### Marks and reforging
 
-- Search, inspect weights and calculate multi-select odds while the Well is open.
-- Selecting an option highlights its draw and excludes modifier families already offered on earlier draws.
-- Switch between the Well and the pool in narrow windows.
-- Expand the selected and removed modifier counts to inspect the full lists during consecutive reveals.
-
-### Item display
-
-- Desecrated, fractured and crafted modifiers each have a distinct source colour.
-- Corrupted, Sanctified and Mirrored states use distinct colours in item previews and exported images.
-- Applying currency gives the item slot a subtle action colour while retaining its rarity border.
-
-### Fixes
-
-- Item status colours now recognise imported labels in all three supported languages.
-- Clicking a pool row in the Well after leaving Picked only now selects the correct modifier.
+- Choose between marking first and immediate reforging for Bloodmarks and Forgemarks.
+- Keep one Bloodmark and multiple Forgemarks on the same item.
+- Resolve all pending marks at the Reforging Bench without revealing a reserved Desecrated modifier.
+- Undo slot placement, revealing, marking and reforging separately.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->
@@ -108,19 +103,21 @@ Choose **Craft in stash** to bring in your current gear and goals. To start over
 <details>
 <summary>深淵与靈魂之井 · Abyss and the Well of Souls</summary>
 
-在「深淵」页先激活「左旋死靈術之兆」和「深淵迴響之兆」，再对手套使用「古老的肋骨」。点「揭露」，按 1–3 选择。右侧「詞綴池」随选择显示对应抽次的权重，多选则估算整组候选的命中率。
+在「深淵」页激活「左旋死靈術之兆」，对手套使用「古老的肋骨」。绿色密文会占一个「前綴」。可以带着它继续做装、保存，或用「破裂石」处理其他「詞綴」。下图有五条，其中四条可选，每条概率 25%。
 
-Activate Sinistral Necromancy and Abyssal Echoes on the Abyss tab, then apply an Ancient Rib to the gloves. Reveal and press 1–3 to select. The pool shows the weights for that draw. Multi-select estimates the chance of matching across the full set of options.
+Activate Sinistral Necromancy and use an Ancient Rib on the gloves. A green line reserves a prefix. Keep crafting, save the item or fracture another modifier. The example below has five modifiers and four possible fracture outcomes at 25% each.
 
 ![Abyss tab · bone groups, active Omens and the first reveal estimate](images/abyss-190.png)
 
-![Well of Souls · the selected option and the second draw’s weights](images/well-192.png)
+![Reserved prefix · four possible fracture outcomes](images/reserved-193.png)
 
-悬停井中的「裝備」可查看绿色密文与待选效果。按 Esc 暂离，回到同一件「裝備」可继续本轮。每轮最多重骰一次，最终确认才计费。使用「腐敗之兆」连续揭露时，每轮各有一次机会，只消耗实际使用的「深淵迴響之兆」。
+想选词时点「靈魂之井」。粘贴或补录时不记得用了哪种骨头，选「不清楚」，工坊按可用的最低档估算，揭露前可以更正。按 1–3 选候选，Esc 暂离。右侧显示对应抽次的权重。骨头使用时计费，确认时只结算实际重骰用的「深淵迴響之兆」。
 
-Hover over the item to see the green glyphs and preview your choice. Press Esc to leave and resume the same reveal on this item. With Putrefaction, each successive round allows one reroll. The final bill counts only the Echoes you used.
+Open the Well of Souls when ready. If the bone is unknown on import or manual entry, the lowest eligible tier is used for estimates. You can correct it before revealing. Press 1–3 to inspect an option and its draw weights or Esc to resume later. The bone is billed on use. Confirmation adds only the Echoes spent on rerolls.
 
-[确认前的悬停预览 · Before confirmation](images/well-hover-192.png) · [确认后的来源色 · Applied modifier](images/well-result-192.png)
+![Well of Souls · the selected option and the second draw’s weights](images/well-193.png)
+
+[确认前的悬停预览 · Before confirmation](images/well-hover-193.png) · [确认后的来源色 · Applied modifier](images/well-result-193.png)
 
 </details>
 
@@ -139,6 +136,10 @@ Enable **Multi-select** in the pool and switch between **Any**, **All** and **At
 **Targeted materials** · Select a Bloodvial to preview an eligible suffix and its equal-weight estimates. Choose a modifier below the material or press **Use** to choose. The only eligible target is selected automatically.
 
 **指定詞綴**　选中血瓶，右侧立即预览一个可选後綴对应的候选池。权重为等权估算。可以在材料下方点选，也可以按「使用」后选择。只有一条可选时会自动选中。
+
+**分批标记**　选择「先標記」即可保留一个「鮮血標記」和多个「熔爐標記」。点「重鑄台」一起锁定结果，已经占位的「褻瀆詞綴」会保留。
+
+**Mark first** to combine one Bloodmark with multiple Forgemarks. Resolve them together at the Reforging Bench while keeping the Desecrated slot unrevealed.
 
 <details>
 <summary>Bloodvial example · 查看血瓶的後綴选择和权重</summary>
