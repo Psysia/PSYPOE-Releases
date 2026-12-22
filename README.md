@@ -9,22 +9,65 @@ Paste your gear or a Trade2 search. Keep the mods you care about, compare two ro
 粘贴游戏里的裝備或市集搜索链接，标出要保留的詞綴，比较两条路线。自己试做几步，看看花了多少，再带着结果回到规划，或查查直接买成品要多少钱。
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.9.1 · 更新说明 / Patch notes](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.1)
+## [v1.9.2 · 更新说明 / Patch notes](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.2)
 
-- 修复真实模式拿取或连续使用「通貨」时「裝備」和整页材料图标短暂闪烁的问题。
+- 真实模式和工作台都能在「通貨」区上方揭露、重骰和确认「褻瀆詞綴」。
+- 揭露时可同时搜索「詞綴」、查看权重和多选试算。
+- 「褻瀆」「已破裂」和「已工藝」现在有各自的来源色。
+- 修复用其他语言导入「裝備」时部分状态缺少对应颜色的问题。
 
 <details>
 <summary>展开全部更新条目 · All changes in Chinese and English</summary>
 
+### 靈魂之井
+
+- 真实模式和工作台都能在「通貨」区上方揭露、重骰和确认「褻瀆詞綴」。
+- 悬停井中的「裝備」可查看绿色密文、原有属性和待选效果。
+- 暂时关闭后可回到同一轮继续选择，最终确认时才记账。
+- 「深淵迴響之兆」会标明本轮是否已重骰，连续揭露时按实际重骰次数计费。
+
+### 詞綴池
+
+- 揭露时可同时搜索「詞綴」、查看权重和多选试算。
+- 点选候选项会定位到对应抽次，并排除先前已抽出的同类「詞綴」。
+- 窄窗口可在「靈魂之井」和「詞綴池」之间切换。
+- 连续揭露时可展开「已選」与「將移除」查看完整清单。
+
+### 裝備显示
+
+- 「褻瀆」「已破裂」和「已工藝」现在有各自的来源色。
+- 「汙染」「聖化」和「複製」状态在预览与导出图片中使用不同颜色。
+- 使用「通貨」时装备格会按操作轻微亮起，保留原来的稀有度边框。
+
 ### 修复
 
-- 修复真实模式拿取或连续使用「通貨」时「裝備」和整页材料图标短暂闪烁的问题。
-- 切换仓库页和搜索材料时，中央「裝備」图标保持显示。
+- 修复用其他语言导入「裝備」时部分状态缺少对应颜色的问题。
+- 退出「只看已選」后，在井旁重新点选会准确勾选当前行。
+
+### Well of Souls
+
+- Reveal, reroll and confirm Desecrated modifiers over the materials in both Stash and Workbench modes.
+- Hover over the item in the Well to see its green glyphs, existing stats and selected option.
+- Reopen the Well to resume the same reveal and pay only on final confirmation.
+- Omen of Abyssal Echoes shows whether you rerolled this round and tracks each reroll across consecutive reveals.
+
+### Modifier pool
+
+- Search, inspect weights and calculate multi-select odds while the Well is open.
+- Selecting an option highlights its draw and excludes modifier families already offered on earlier draws.
+- Switch between the Well and the pool in narrow windows.
+- Expand the selected and removed modifier counts to inspect the full lists during consecutive reveals.
+
+### Item display
+
+- Desecrated, fractured and crafted modifiers each have a distinct source colour.
+- Corrupted, Sanctified and Mirrored states use distinct colours in item previews and exported images.
+- Applying currency gives the item slot a subtle action colour while retaining its rarity border.
 
 ### Fixes
 
-- Fixed a flash of placeholder icons when picking up currency or using it repeatedly in the Stash.
-- The center item stays visible when switching stash tabs or searching for materials.
+- Item status colours now recognise imported labels in all three supported languages.
+- Clicking a pool row in the Well after leaving Picked only now selects the correct modifier.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->
@@ -65,13 +108,19 @@ Choose **Craft in stash** to bring in your current gear and goals. To start over
 <details>
 <summary>深淵与靈魂之井 · Abyss and the Well of Souls</summary>
 
-这双手套在「深淵」页激活了「左旋死靈術之兆」和「深淵迴響之兆」。使用「古老的肋骨」后点「揭露」，按 1–3 选择，再确认。没重骰就不会消耗「深淵迴響之兆」。临时关闭可在同一件「裝備」上继续本轮。特殊权重为估算。
+在「深淵」页先激活「左旋死靈術之兆」和「深淵迴響之兆」，再对手套使用「古老的肋骨」。点「揭露」，按 1–3 选择。右侧「詞綴池」随选择显示对应抽次的权重，多选则估算整组候选的命中率。
 
-On these gloves, activate Sinistral Necromancy and Abyssal Echoes, then apply an Ancient Rib. Reveal, press 1–3 to select and confirm. Closing the Well preserves the choices for this item during the session. Only a reroll uses Echoes. Special pool weights are estimates.
+Activate Sinistral Necromancy and Abyssal Echoes on the Abyss tab, then apply an Ancient Rib to the gloves. Reveal and press 1–3 to select. The pool shows the weights for that draw. Multi-select estimates the chance of matching across the full set of options.
 
 ![Abyss tab · bone groups, active Omens and the first reveal estimate](images/abyss-190.png)
 
-![Well of Souls · one option selected with optional reroll priced separately](images/well-190.png)
+![Well of Souls · the selected option and the second draw’s weights](images/well-192.png)
+
+悬停井中的「裝備」可查看绿色密文与待选效果。按 Esc 暂离，回到同一件「裝備」可继续本轮。每轮最多重骰一次，最终确认才计费。使用「腐敗之兆」连续揭露时，每轮各有一次机会，只消耗实际使用的「深淵迴響之兆」。
+
+Hover over the item to see the green glyphs and preview your choice. Press Esc to leave and resume the same reveal on this item. With Putrefaction, each successive round allows one reroll. The final bill counts only the Echoes you used.
+
+[确认前的悬停预览 · Before confirmation](images/well-hover-192.png) · [确认后的来源色 · Applied modifier](images/well-result-192.png)
 
 </details>
 
