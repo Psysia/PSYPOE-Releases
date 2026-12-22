@@ -13,28 +13,25 @@ Paste a Path of Exile 2 item, choose your modifiers and compare crafting odds an
 - **Compare costs** using the bill for materials and Trade for finished items.
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.9.6 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.6)
+## [v1.9.7 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.7)
 
-Restored the item level 65 dagger prefix that gives Dagger Skills a 15–25% chance to double the number of Projectiles fired.
+Plan for increased Minion Cooldown Recovery Rate on rings using an Altered Collarbone.
 
 <details>
 <summary>More changes</summary>
 
-### Desecrated modifiers
+### Modifier sources
 
-- Added 54 missing entries across daggers, one-handed swords, two-handed swords and traps.
-- Updated seven effects on foci, wands and staves.
-- Legacy modifiers still load on existing items and no longer appear in new reveals.
+- All 36 Altered Collarbone outcomes on rings, belts and amulets can now be set as goals.
+- For 34 identical effects, keep the birth craft if present or try Desecration if missing.
+- Pick the two Offering effect ranges separately.
 
-### Search and import
+### Planning and simulation
 
-- Search for double projectiles in Modifier weights to jump to the Desecrated pool.
-- Import the new modifiers in all three languages and use them in trade searches.
-
-### Updates and help
-
-- See what changed once after an update and press F1 to read the notes again.
-- Switch between English and Chinese on the project page to watch a two-and-a-half-minute tour in your language.
+- Find bones by modifier and set goals from the materials catalog, weights table or simulator pool.
+- Reveal an existing Altered Collarbone slot without charging for a second bone.
+- See why Essence of the Breach and Bloodforging goals conflict.
+- Planning and simulation now use the same reveal pool, with unverified weights kept behind the estimates option.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->

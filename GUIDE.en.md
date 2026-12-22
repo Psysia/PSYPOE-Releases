@@ -34,6 +34,7 @@ In **Stash**, right-click an Omen to arm it. A red frame means it is active. Rig
 |---|---|
 | Double projectiles on a dagger | At item level 65 or higher, search for **double projectiles** under **Modifier weights → Desecrated**. This prefix cannot roll with an ordinary Exalted Orb. The 15–25% refers to the skill effect. |
 | See reveal options | Under Abyss, choose a compatible material. Keep the green slot unrevealed while crafting or choose an option at the Well of Souls. Enable special pool estimates in crafting settings to plan with unverified weights. |
+| Minion cooldown recovery on a ring | Search for **Minions Cooldown** under **Add goal**. **Auto** keeps a matching birth craft if present. Otherwise, try an Altered Collarbone on a rare ring and reveal the result. |
 | Find birth-only modifiers | Open the Genesis Tree for a ring, belt or amulet. Birth-only modifiers must come with the base. |
 | Convert a resistance | Select a Flux and check eligible modifiers and locks. Previewing a removal branch leaves the roll random. |
 | Target a modifier | Materials that need a target show eligible modifiers. You can place marks first and resolve them together at the Reforging Bench. |
