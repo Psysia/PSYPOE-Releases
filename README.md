@@ -23,15 +23,19 @@ Paste your gear or a Trade2 search. Keep the mods you care about, compare two ro
 
 ### Neon · 霓虹皮肤
 
-**Neon is the default in 1.8.2.** Your saved skin is preserved. Change it in **Preferences → Interface skin**. Both skins use the same toolbar. Choose **Craft** to try a roll, then **Plan** to continue with the result.
+**Neon is the default.** Your saved skin is preserved. Change it in **Preferences → Interface skin**. Both skins use the same toolbar. Choose **Craft** to try a roll, then **Plan** to continue with the result.
 
 **霓虹现为默认皮肤。** 已保存的皮肤选择会保留，可在 **偏好設定 → 介面樣式** 切换。两套皮肤共用经典顶栏。点「模擬做裝」试做，再点「返回規劃」带回结果。
 
-The bench keeps the modifier pool open. Orbs and Omens use the same six-column grid. Open **Bill** next to the tracked totals and **Trade** beside the current item.
+The bench keeps the modifier pool open. Tags wrap below each modifier, even in narrow windows. Orbs and Omens use the same six-column grid. Open **Bill** next to the tracked totals and **Trade** beside the current item.
 
-做装台右侧展开詞綴池。「通貨」和「預兆」每行六格，悬停可查看完整效果。记账金额旁可打开「帳單」，当前裝備旁可打开「市集搜尋」。
+做装台右侧展开詞綴池。标签默认显示在各条詞綴下方，窗口较窄时自动换行。「通貨」和「預兆」每行六格，悬停可查看完整效果。记账金额旁可打开「帳單」，当前裝備旁可打开「市集搜尋」。
 
-![PSYPOE 1.8.2 Neon bench with the item, compact orbs, omens and open modifier pool](images/neon-18.png)
+**Pool multi-select** · Turn on **Multi-select** and click any rows to see the chance of hitting at least one of those exact tiers. Search, filters and sorting keep your choices. Open **Currency odds** to compare compatible rolls. Your goals and bill stay unchanged while you compare.
+
+**池内多选** · 打开「多選」，直接点选几行，右上角就会显示至少命中一条的概率。搜索、筛选和排序都会保留勾选。再点「通貨命中率」即可比较适用的通貨。试算不会改动目标或账单。
+
+![PSYPOE 1.8.3 showing three selected cold damage tiers, visible tags and a combined 0.78% chance](images/pool-183.png)
 
 **Targeted materials** · Select a Bloodvial to preview an eligible suffix and its equal-weight estimates. Choose a modifier below the material or press **Use** to choose. The only eligible target is selected automatically.
 
@@ -125,9 +129,9 @@ Choose **Vaal ×2**. After the first corruption, select an Architect’s Orb to 
 
 ![Estimated double corruption branches and the enchantment pool](images/double-17.png)
 
-**Material coverage in 1.8.2** · The catalog lists 637 entries. Across supported bases, 563 have an action or preview, 56 support manual logging only and 18 are inactive. Some previews show candidates without verified odds.
+**Material coverage in 1.8.3** · The catalog lists 637 entries. Across supported bases, 563 have an action or preview, 56 support manual logging only and 18 are inactive. Some previews show candidates without verified odds.
 
-**通貨与材料覆盖范围** · 1.8.2 版共收录 637 项，跨底材有 563 项能操作或预览，56 项只支持手动记账，18 项停用。部分预览只列候选。点 **全部通貨** 可按类别、名称和效果查找。
+**通貨与材料覆盖范围** · 1.8.3 版共收录 637 项，跨底材有 563 项能操作或预览，56 项只支持手动记账，18 项停用。部分预览只列候选。点 **全部通貨** 可按类别、名称和效果查找。
 
 ### Keep or remove
 
