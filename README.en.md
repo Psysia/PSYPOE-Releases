@@ -13,31 +13,33 @@ Paste a Path of Exile 2 item, choose your modifiers and compare crafting odds an
 - **Compare costs** using the bill for materials and Trade for finished items.
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.9.8 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.8)
+## [v1.9.9 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.9)
 
-Use a Greater Essence of Battle on a Trap for 237–346 Accuracy Rating.
+Use Essence of the Breach after Bloodforging without losing existing fractured modifiers.
 
 <details>
 <summary>More changes</summary>
 
-### Material effects
+### Bloodvials and essences
 
-- Concentrated Liquid Fear and its Ancient version now grant Critical Damage Bonus.
-- Liquid Despair and its Ancient version grant Ailment Magnitude on Emeralds and Skill Effect Duration on Sapphires.
-- Ancient Potent Liquid Melancholy upgrades radius to Large and reduces the effect of Small Passives in radius by 25%.
-- Swift Alloy is no longer offered for belts, and existing items keep their old modifiers.
+- When targeting Bloodforging and maximum Quality together, the planner uses the Bloodvial first.
+- Planning from a single existing Bloodmark starts at the Reforging Bench without charging for another vial.
+- Added Eldra outcomes for shields, bucklers and foci, and Komaki outcomes for sceptres.
 
-### Search and planning
+### Fractures and odds
 
-- Search goals by material name to see outcomes on the current base.
-- Find shared modifiers under regular rolls or their material source without counting them twice.
-- Essences of Enhancement and Battle now show only the applicable effect for each base.
+- Fracturing Orbs require four fracturable modifiers and exclude both revealed and unrevealed Desecrated modifiers.
+- Ordinary crafted modifiers can fracture and still occupy a crafted slot.
+- Marks applied before another slot fractures can still be revealed unless the mark itself is fractured.
+- The planner can follow a Forgemark reveal with a compatible essence.
+- When unpriced routes tie on success and risk, the planner prefers fewer steps.
+- Fixed a minimum-cost calculation error when a free reveal leads to a paid step.
 
-### Import and trade
+### Items and imports
 
-- More Chinese labels are recognized, and hybrid rolls stay with their stats when lines wrap or change order.
-- Time-Lost Jewels show the Notable Passive condition, and trade searches prefer dedicated Desecrated filters.
-- The helmet Bloodmark now distinguishes reduced and increased Curse Skill duration.
+- Added Essence of the Sanguar, Bloodbound Essence, two Enriched amulets and Puppet Master modifiers on sceptres.
+- Updated ring and amulet ranges and weights while preserving imports with older detailed ranges.
+- Jewels with an existing extra prefix or suffix now use their actual slot limits.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->

@@ -40,6 +40,8 @@ Search by material name in **Add goal**, or filter by Essence or Liquid Emotion 
 | Find birth-only modifiers | Open the Genesis Tree for a ring, belt or amulet. Birth-only modifiers must come with the base. |
 | Convert a resistance | Select a Flux and check eligible modifiers and locks. Previewing a removal branch leaves the roll random. |
 | Target a modifier | Materials that need a target show eligible modifiers. You can place marks first and resolve them together at the Reforging Bench. |
+| Bloodforging and Essence of the Breach | On a rare ring or amulet of item level 72 or higher, reforge the Bloodmark first. The essence preserves fractures and needs a removable modifier and a free crafted slot. |
+| Fracturing Orb | At least four modifiers must be eligible. Revealed and unrevealed Desecrated modifiers are excluded. |
 | Add a Rune effect | Check base, sockets and activation requirements. A seventh modifier requires a compatible extra slot. |
 
 ## Track costs and save work
