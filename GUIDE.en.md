@@ -30,6 +30,10 @@ For example, select Fire, Cold and Lightning Resistance, then choose **Any** if 
 
 In **Stash**, right-click an Omen to arm it. A red frame means it is active. Right-click currency and left-click the center item. Hold **Shift** to repeat, press **Esc** to put it down or hold **Alt** over the item for details. Start with a normal or exceptional base, or bring your current item from Plan.
 
+**Combine Omens.** For a Chaos Orb, choose a side and add Omen of Whittling. For Essence and Alloy exchanges, a Crystallisation Omen controls which side loses a modifier. Compare checks both directions for safe rolls. Compatible Omens stay armed across grades and modes.
+
+**Desecration and rerolls.** A Jawbone can offer regular modifiers on Sceptres. Enable special-pool estimates to compare this route when one more hit will finish the item. On eligible weapons and jewellery, combine a side, a Lich and Omen of Abyssal Echoes. A replaceable Mark of the Abyssal Lord fixes the side. Before revealing, compare first-round odds with the cumulative chance after one reroll. Only a reroll you use is charged. Side and Lich priority estimates follow community findings.
+
 ## Special modifiers
 
 Search by material name in **Add goal**, or filter by Essence or Liquid Emotion to see outcomes on the current base. For example, search for Greater Essence of Battle on a Trap to find Accuracy Rating. A modifier shared with the regular pool counts only once.

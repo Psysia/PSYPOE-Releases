@@ -13,23 +13,28 @@ Paste a Path of Exile 2 item, choose your modifiers and compare crafting odds an
 - **Compare costs** using the bill for materials and Trade for finished items.
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.9.10 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.10)
+## [v1.9.11 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.11)
 
-Combine Omen of Catalysing Exaltation with either Sinistral or Dextral Exaltation.
+Keep compatible Omens when changing currency grades, bones or direction.
 
 <details>
 <summary>More changes</summary>
 
-### Bench and stash
+### Omens and simulation
 
-- Keep compatible Omens when changing Exalted Orb grades or switching between prefixes and suffixes.
-- Preview quality spent and estimated weights, with a warning if the pool has no matching tags.
+- Block a directed removal if the selected side has no eligible modifiers.
+- Omen of Chance protects the base on failure without guaranteeing an upgrade.
+- Omen of Corruption is now listed as unavailable in the current league.
 
-### Planning and import
+### Planner and odds
 
-- Currency odds and the planner now compare directional Catalyst rolls, including estimates with Greater Exaltation.
-- The planner credits matching quality once and charges only for the top-up on first use.
-- Pasting a ring or amulet detects its Catalyst type and lets you correct it before import.
+- Sceptres can reveal regular modifiers with a Jawbone.
+- Enable special-pool estimates to compare Desecration for the last required regular modifier.
+- Currency comparisons include safe directional Essence and Alloy combinations.
+- Essence of the Abyss estimates Mark placement from the slots open after removal.
+- Compare directed and undirected Desecration, reusing the side of a replaceable Mark.
+- Reveal estimates prioritize distinct modifier families of the selected Lich across all three choices.
+- See both first-reveal odds and cumulative odds with one Omen of Abyssal Echoes reroll.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->
