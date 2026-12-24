@@ -26,6 +26,8 @@ Choose currency and Omens on the Bench. The pool on the right shows eligible res
 
 For example, select Fire, Cold and Lightning Resistance, then choose **Any** if one resistance is enough. Switch to **At least 2** to require two. Check the number of rolls and available slots.
 
+**Directional Catalyst rolls** — Apply a Catalyst to a ring or amulet. Arm Omen of Catalysing Exaltation together with Sinistral Exaltation for prefixes or Dextral Exaltation for suffixes, then use an Exalted Orb. This spends quality to favour matching tags. Other modifiers can still roll. The simulator estimates 20% and 40% quality. Enable the comparison under **Crafting options** for automatic planning.
+
 In **Stash**, right-click an Omen to arm it. A red frame means it is active. Right-click currency and left-click the center item. Hold **Shift** to repeat, press **Esc** to put it down or hold **Alt** over the item for details. Start with a normal or exceptional base, or bring your current item from Plan.
 
 ## Special modifiers

@@ -13,33 +13,23 @@ Paste a Path of Exile 2 item, choose your modifiers and compare crafting odds an
 - **Compare costs** using the bill for materials and Trade for finished items.
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.9.9 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.9)
+## [v1.9.10 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.10)
 
-Use Essence of the Breach after Bloodforging without losing existing fractured modifiers.
+Combine Omen of Catalysing Exaltation with either Sinistral or Dextral Exaltation.
 
 <details>
 <summary>More changes</summary>
 
-### Bloodvials and essences
+### Bench and stash
 
-- When targeting Bloodforging and maximum Quality together, the planner uses the Bloodvial first.
-- Planning from a single existing Bloodmark starts at the Reforging Bench without charging for another vial.
-- Added Eldra outcomes for shields, bucklers and foci, and Komaki outcomes for sceptres.
+- Keep compatible Omens when changing Exalted Orb grades or switching between prefixes and suffixes.
+- Preview quality spent and estimated weights, with a warning if the pool has no matching tags.
 
-### Fractures and odds
+### Planning and import
 
-- Fracturing Orbs require four fracturable modifiers and exclude both revealed and unrevealed Desecrated modifiers.
-- Ordinary crafted modifiers can fracture and still occupy a crafted slot.
-- Marks applied before another slot fractures can still be revealed unless the mark itself is fractured.
-- The planner can follow a Forgemark reveal with a compatible essence.
-- When unpriced routes tie on success and risk, the planner prefers fewer steps.
-- Fixed a minimum-cost calculation error when a free reveal leads to a paid step.
-
-### Items and imports
-
-- Added Essence of the Sanguar, Bloodbound Essence, two Enriched amulets and Puppet Master modifiers on sceptres.
-- Updated ring and amulet ranges and weights while preserving imports with older detailed ranges.
-- Jewels with an existing extra prefix or suffix now use their actual slot limits.
+- Currency odds and the planner now compare directional Catalyst rolls, including estimates with Greater Exaltation.
+- The planner credits matching quality once and charges only for the top-up on first use.
+- Pasting a ring or amulet detects its Catalyst type and lets you correct it before import.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->
