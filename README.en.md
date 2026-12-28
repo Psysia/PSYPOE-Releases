@@ -13,24 +13,27 @@ Paste a Path of Exile 2 item, choose your modifiers and compare crafting odds an
 - **Compare costs** using the bill for materials and Trade for finished items.
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.9.12 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.12)
+## [v1.10.0 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.10.0)
 
-Fixed Betrayal of Aldur failing to convert multiple modifiers of the same tier to Chaos Damage.
+Browse 516 Uniques with original game art and filter by name, base, modifier or crafting method.
 
 <details>
 <summary>More changes</summary>
 
-### Runes and sockets
+### Unique equipment
 
-- All four conversion Runes use matching tiers and preserve Fractured modifiers and those without an equivalent.
-- Masterwork Rune can upgrade Tempered Runes and shows the next tier in the socket picker.
-- Targes now accept Ancient Rune of Dueling and show the correct effect of Idol of Greust.
-- Weapon stats now include added damage from 17 augments.
-- Socketing now explains full sockets, missing conversion targets and Corrupted item restrictions.
+- Paste item text in Traditional Chinese, Simplified Chinese or English, or enter starting rolls manually.
+- Preview the cost and Rune before using Aldur's Legacy on one of 72 eligible Uniques.
+- Socket a crafted Legacy directly into a compatible item other than its source Unique.
 
 ### Crafting simulation
 
-- Equal-weight estimates cover four tiers of Essence of the Infinite and three Liquid Emotions.
+- Reroll Unique values with Divine Orbs, add Augment Sockets and improve Quality.
+- Simulate Corruption, double Corruption and Vaal Cultivation with estimates clearly marked.
+- Runeforging includes 339 upgrade results, second-stage upgrades and five Starlit Ore recipes.
+- Instil amulets using 962 recipes with ordered Liquid Emotions.
+- Apply Catalysts, improve Flask Quality and upgrade granted skills with itemized costs.
+- Continue crafting after a successful Orb of Chance trial when a candidate is available.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->
