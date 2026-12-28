@@ -13,28 +13,24 @@ Paste a Path of Exile 2 item, choose your modifiers and compare crafting odds an
 - **Compare costs** using the bill for materials and Trade for finished items.
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.9.11 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.11)
+## [v1.9.12 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.9.12)
 
-Keep compatible Omens when changing currency grades, bones or direction.
+Fixed Betrayal of Aldur failing to convert multiple modifiers of the same tier to Chaos Damage.
 
 <details>
 <summary>More changes</summary>
 
-### Omens and simulation
+### Runes and sockets
 
-- Block a directed removal if the selected side has no eligible modifiers.
-- Omen of Chance protects the base on failure without guaranteeing an upgrade.
-- Omen of Corruption is now listed as unavailable in the current league.
+- All four conversion Runes use matching tiers and preserve Fractured modifiers and those without an equivalent.
+- Masterwork Rune can upgrade Tempered Runes and shows the next tier in the socket picker.
+- Targes now accept Ancient Rune of Dueling and show the correct effect of Idol of Greust.
+- Weapon stats now include added damage from 17 augments.
+- Socketing now explains full sockets, missing conversion targets and Corrupted item restrictions.
 
-### Planner and odds
+### Crafting simulation
 
-- Sceptres can reveal regular modifiers with a Jawbone.
-- Enable special-pool estimates to compare Desecration for the last required regular modifier.
-- Currency comparisons include safe directional Essence and Alloy combinations.
-- Essence of the Abyss estimates Mark placement from the slots open after removal.
-- Compare directed and undirected Desecration, reusing the side of a replaceable Mark.
-- Reveal estimates prioritize distinct modifier families of the selected Lich across all three choices.
-- See both first-reveal odds and cumulative odds with one Omen of Abyssal Echoes reroll.
+- Equal-weight estimates cover four tiers of Essence of the Infinite and three Liquid Emotions.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->
