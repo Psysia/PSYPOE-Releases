@@ -13,18 +13,28 @@ Paste a Path of Exile 2 item, choose your modifiers and compare crafting odds an
 - **Compare costs** using the bill for materials and Trade for finished items.
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.10.2 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.10.2)
+## [v1.11.0 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.11.0)
 
-Fixed an issue that prevented Heart of the Well from revealing Desecrated modifiers at the Well of Souls.
+Identify trays of Voices or use Orbs of Chance to chase Headhunter and Mageblood in the new Scratch stash.
 
 <details>
 <summary>More changes</summary>
 
-### Heart of the Well
+### Scratch stash
 
-- Choose the four-modifier version or add a fifth modifier as an extra suffix in Bench or Stash.
-- Browse all 73 exclusive modifiers, with zero-weight entries and conflicting groups excluded from new offers.
-- Import partially revealed jewels and pay for Abyssal Echoes only when you reroll.
+- Browse 516 Uniques, simulate 510 of them and target 403 with Orbs of Chance.
+- In Stash view, right-click a currency and hold Shift for repeated clicks, with separate steps for double corruption.
+- Reveal one item or a full tab, stop on a hit, save favourites and send results to the bench.
+- Review the evidence behind estimated odds and enter your own samples to adjust them.
+- Track tray costs, resume where you left off and revisit the five most recent trays.
+- Set starting quality and choose between whole-item replacement and modifier changes with a Vaal Cultivation Orb.
+
+### Unique items
+
+- Browse 485 effects across all 97 Affinities on Pale Sovereign’s Demand.
+- Divine Orbs reroll existing Affinities while preserving their tiers and count.
+- Mageblood supports all 14 possible Legacies, duplicates and rerolls.
+- Fixed restricted drops appearing in Chance pools and validation of negative rolls after corruption.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->
