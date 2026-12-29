@@ -13,27 +13,17 @@ Paste a Path of Exile 2 item, choose your modifiers and compare crafting odds an
 - **Compare costs** using the bill for materials and Trade for finished items.
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.10.0 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.10.0)
+## [v1.10.1 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.10.1)
 
-Browse 516 Uniques with original game art and filter by name, base, modifier or crafting method.
+PSYPOE now shows the current step and elapsed time while installing WebView2.
 
 <details>
 <summary>More changes</summary>
 
-### Unique equipment
+### First launch
 
-- Paste item text in Traditional Chinese, Simplified Chinese or English, or enter starting rolls manually.
-- Preview the cost and Rune before using Aldur's Legacy on one of 72 eligible Uniques.
-- Socket a crafted Legacy directly into a compatible item other than its source Unique.
-
-### Crafting simulation
-
-- Reroll Unique values with Divine Orbs, add Augment Sockets and improve Quality.
-- Simulate Corruption, double Corruption and Vaal Cultivation with estimates clearly marked.
-- Runeforging includes 339 upgrade results, second-stage upgrades and five Starlit Ore recipes.
-- Instil amulets using 962 recipes with ordered Liquid Emotions.
-- Apply Catalysts, improve Flask Quality and upgrade granted skills with itemized costs.
-- Continue crafting after a successful Orb of Chance trial when a candidate is available.
+- A separate notice appears if the progress window cannot open.
+- If setup fails, you can retry, cancel or download Microsoft's x64 offline installer.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->
