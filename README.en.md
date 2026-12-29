@@ -13,22 +13,24 @@ Paste a Path of Exile 2 item, choose your modifiers and compare crafting odds an
 - **Compare costs** using the bill for materials and Trade for finished items.
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.12.1 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.12.1)
+## [v1.12.2 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.12.2)
 
-Use 12 items from a tray of 100 and the cost and profit figures count only those 12 purchases and the currency spent.
+Flesh Crucible shows which keystone can be replaced and names both keystones when it rolls two.
 
 <details>
 <summary>More changes</summary>
 
-### Scratch costs
+### Cultivation preview
 
-- Both modes now show the full tray price, used purchases and remaining stock value separately.
-- Rerolls and two-step corruption charge the item once per slot, while saved bases remain in stock.
+- Atziri's Splendour shows which equipment slot grants the current Soul Core bonus.
+- Modifiers known to come from cultivation appear in orange-red.
+- The catalogue and Scratch goals label random effects, and old saves flag missing rolls as unknown.
 
-### Headhunter fixes
+### Imports and trade
 
-- All five steal effects on corrupted Headhunters now show the monster modifier by name, such as Shroud Walker for 69.
-- Saved rolls display their names and trade estimates check the actual monster modifier stolen.
+- Trade imports preserve cultivation markers and double corruption.
+- Scratch can target a specific pair of keystones when cultivating Flesh Crucible.
+- Scratch estimates now match all 38 Flesh Crucible keystones individually and check item-local defences added by cultivation.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->
