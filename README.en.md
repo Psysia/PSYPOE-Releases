@@ -13,22 +13,30 @@ Paste a Path of Exile 2 item, choose your modifiers and compare crafting odds an
 - **Compare costs** using the bill for materials and Trade for finished items.
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.11.1 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.11.1)
+## [v1.12.0 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.12.0)
 
-The Scratch button now sits to the left of Currency, apart from Craft.
+Scratch now checks global Trade2 listings separately for unidentified Voices and each of its three socket counts.
 
 <details>
 <summary>More changes</summary>
 
-### Scratch stash
+### Trade estimates
 
-- Hover over a slot in Batch view to preview the item, then move away to return to your selection.
+- Pale Sovereign’s Demand matches the actual Affinity combination and shows a separate estimate for the same Greater Affinity.
+- Compare all 19 Greater Affinities and locate matching jewels in your tray.
+- Other items are checked against their base, identification state, modifiers and rolls.
+- Each group shows the sample size, lowest ask, mean and median, with an option to enter your own price.
 
-### Prices and costs
+### Scratch profit and loss
 
-- Global leagues now show price estimates and listing counts for Voices and other Uniques.
-- Voices has no separate estimates by socket count or identification status, so you can enter your actual cost.
-- Active trays keep their original prices and you can fill a missing price from Tray costs.
+- Both modes estimate profit from the last item in each slot and the currency spent.
+- Missing costs and asks are flagged, and untouched items keep their purchase value.
+- See partial profit for priced items and choose whether to use similar rolls when exact quotes are missing.
+
+### Crafting fixes
+
+- Forgemarks can now replace revealed Desecrated modifiers on amulets and other eligible items.
+- Bloodvials can replace revealed Desecrated suffixes and Crimson Silver can upgrade eligible regular modifiers.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->
