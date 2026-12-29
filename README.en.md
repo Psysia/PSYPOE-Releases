@@ -13,30 +13,22 @@ Paste a Path of Exile 2 item, choose your modifiers and compare crafting odds an
 - **Compare costs** using the bill for materials and Trade for finished items.
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.12.0 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.12.0)
+## [v1.12.1 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.12.1)
 
-Scratch now checks global Trade2 listings separately for unidentified Voices and each of its three socket counts.
+Use 12 items from a tray of 100 and the cost and profit figures count only those 12 purchases and the currency spent.
 
 <details>
 <summary>More changes</summary>
 
-### Trade estimates
+### Scratch costs
 
-- Pale Sovereign’s Demand matches the actual Affinity combination and shows a separate estimate for the same Greater Affinity.
-- Compare all 19 Greater Affinities and locate matching jewels in your tray.
-- Other items are checked against their base, identification state, modifiers and rolls.
-- Each group shows the sample size, lowest ask, mean and median, with an option to enter your own price.
+- Both modes now show the full tray price, used purchases and remaining stock value separately.
+- Rerolls and two-step corruption charge the item once per slot, while saved bases remain in stock.
 
-### Scratch profit and loss
+### Headhunter fixes
 
-- Both modes estimate profit from the last item in each slot and the currency spent.
-- Missing costs and asks are flagged, and untouched items keep their purchase value.
-- See partial profit for priced items and choose whether to use similar rolls when exact quotes are missing.
-
-### Crafting fixes
-
-- Forgemarks can now replace revealed Desecrated modifiers on amulets and other eligible items.
-- Bloodvials can replace revealed Desecrated suffixes and Crimson Silver can upgrade eligible regular modifiers.
+- All five steal effects on corrupted Headhunters now show the monster modifier by name, such as Shroud Walker for 69.
+- Saved rolls display their names and trade estimates check the actual monster modifier stolen.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->
