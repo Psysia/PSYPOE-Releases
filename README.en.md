@@ -13,17 +13,18 @@ Paste a Path of Exile 2 item, choose your modifiers and compare crafting odds an
 - **Compare costs** using the bill for materials and Trade for finished items.
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.10.1 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.10.1)
+## [v1.10.2 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.10.2)
 
-PSYPOE now shows the current step and elapsed time while installing WebView2.
+Fixed an issue that prevented Heart of the Well from revealing Desecrated modifiers at the Well of Souls.
 
 <details>
 <summary>More changes</summary>
 
-### First launch
+### Heart of the Well
 
-- A separate notice appears if the progress window cannot open.
-- If setup fails, you can retry, cancel or download Microsoft's x64 offline installer.
+- Choose the four-modifier version or add a fifth modifier as an extra suffix in Bench or Stash.
+- Browse all 73 exclusive modifiers, with zero-weight entries and conflicting groups excluded from new offers.
+- Import partially revealed jewels and pay for Abyssal Echoes only when you reroll.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->

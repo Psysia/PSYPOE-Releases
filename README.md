@@ -13,17 +13,18 @@
 - **比价**　账单记录每次消耗，市集帮你比较自己做和直接买的花费。
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.10.1 · 本版更新](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.10.1)
+## [v1.10.2 · 本版更新](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.10.2)
 
-首次安装 WebView2 时，工坊会显示当前步骤和已等待时间。
+修复「水井之心」无法在「靈魂之井」揭露「褻瀆詞綴」的问题。
 
 <details>
 <summary>展开其余更新</summary>
 
-### 首次启动
+### 水井之心
 
-- 如果进度窗口无法打开，工坊会另行提示。
-- 安装失败时，可重试、取消或直接下载微软官方 x64 离线安装包。
+- 工作台和真实模式均可切换四条版和额外一条「後綴」的五条版。
+- 可查 73 条专属「詞綴」，新揭露排除权重为零和同族冲突的结果。
+- 支持导入部分揭露的装备，「深淵迴響之兆」只按实际重骰次数计费。
 
 </details>
 <!-- PSYPOE-CHANGES-END -->
