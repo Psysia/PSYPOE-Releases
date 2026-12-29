@@ -13,24 +13,24 @@ Paste a Path of Exile 2 item, choose your modifiers and compare crafting odds an
 - **Compare costs** using the bill for materials and Trade for finished items.
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.12.2 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.12.2)
+## [v1.12.3 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.12.3)
 
-Flesh Crucible shows which keystone can be replaced and names both keystones when it rolls two.
+Hover over an item and hold Alt to inspect modifiers on the bench, in the stash or in Scratch.
 
 <details>
 <summary>More changes</summary>
 
-### Cultivation preview
+### Hold Alt for effects
 
-- Atziri's Splendour shows which equipment slot grants the current Soul Core bonus.
-- Modifiers known to come from cultivation appear in orange-red.
-- The catalogue and Scratch goals label random effects, and old saves flag missing rolls as unknown.
+- Mageblood lists base effects once per distinct Legacy and shows the duplicate bonus separately.
+- Pale Sovereign's Demand shows the bonuses unlocked by each matching item for every rolled Affinity.
+- Megalomaniac, instilled amulets and Flesh Crucible now show their passive effects.
 
-### Imports and trade
+### Previews and controls
 
-- Trade imports preserve cultivation markers and double corruption.
-- Scratch can target a specific pair of keystones when cultivating Flesh Crucible.
-- Scratch estimates now match all 38 Flesh Crucible keystones individually and check item-local defences added by cultivation.
+- Heroic Tragedy and Undying Hate show how they transform keystones in radius.
+- Hold Alt to look up granted skills and keywords with descriptions.
+- Keep holding Alt to refresh details when switching cells or rerolling, and scroll to read longer descriptions.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->
