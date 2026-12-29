@@ -13,28 +13,22 @@ Paste a Path of Exile 2 item, choose your modifiers and compare crafting odds an
 - **Compare costs** using the bill for materials and Trade for finished items.
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.11.0 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.11.0)
+## [v1.11.1 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.11.1)
 
-Identify trays of Voices or use Orbs of Chance to chase Headhunter and Mageblood in the new Scratch stash.
+The Scratch button now sits to the left of Currency, apart from Craft.
 
 <details>
 <summary>More changes</summary>
 
 ### Scratch stash
 
-- Browse 516 Uniques, simulate 510 of them and target 403 with Orbs of Chance.
-- In Stash view, right-click a currency and hold Shift for repeated clicks, with separate steps for double corruption.
-- Reveal one item or a full tab, stop on a hit, save favourites and send results to the bench.
-- Review the evidence behind estimated odds and enter your own samples to adjust them.
-- Track tray costs, resume where you left off and revisit the five most recent trays.
-- Set starting quality and choose between whole-item replacement and modifier changes with a Vaal Cultivation Orb.
+- Hover over a slot in Batch view to preview the item, then move away to return to your selection.
 
-### Unique items
+### Prices and costs
 
-- Browse 485 effects across all 97 Affinities on Pale Sovereign’s Demand.
-- Divine Orbs reroll existing Affinities while preserving their tiers and count.
-- Mageblood supports all 14 possible Legacies, duplicates and rerolls.
-- Fixed restricted drops appearing in Chance pools and validation of negative rolls after corruption.
+- Global leagues now show price estimates and listing counts for Voices and other Uniques.
+- Voices has no separate estimates by socket count or identification status, so you can enter your actual cost.
+- Active trays keep their original prices and you can fill a missing price from Tray costs.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->
