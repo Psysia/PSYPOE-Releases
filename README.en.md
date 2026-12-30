@@ -13,18 +13,35 @@ Paste a Path of Exile 2 item, choose your modifiers and compare crafting odds an
 - **Compare costs** using the bill for materials and Trade for finished items.
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.13.1 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.13.1)
+## [v1.13.2 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.13.2)
 
-You can now use the matching Bloodvial on a magic item by choosing an eligible suffix to replace with a Bloodmark.
+Magic items now accept matching Forgemarks and keep their rarity when reforged.
 
 <details>
 <summary>More changes</summary>
 
-### Bloodvial fixes
+### Crafting fixes
 
-- Reforge immediately or save the marked item and reveal it later without spending a second Bloodvial.
-- Both automatic and custom plans keep the item magic after reforging and check its remaining slots for the next step.
-- The bench now explains that a Bloodvial needs a replaceable suffix when your item has only prefixes.
+- Upgrading Forgemarks can raise an existing modifier one tier beyond the usual item level requirement.
+- Greater and Perfect orbs work on eligible Jewels with the same odds for single-tier modifiers.
+- A rare Jewel with four fracturable modifiers now accepts a Fracturing Orb.
+- Omen of Catalysing Exaltation can use existing Catalyst quality, and the planner credits it on the first use.
+- Skills granted by Bloodmarks now accept Perfect Flux and the appropriate Jeweller’s Orbs.
+
+### Bases and sockets
+
+- Grasping Mail and its forged variants track armour quality and Catalyst quality separately.
+- Grasping Ring, Corona Amulet and Stalking Belt now accept Augments for their corresponding armour slots.
+- Bat Idol is now available for Boots and Sceptres.
+- Fixed socket limits for Kalguuran and Runic Shortswords and quality limits for Greatbows and Warbows.
+- Orb of Extraction now recovers unbound Augments from corrupted equipment and destroys the item.
+
+### Corruption and recording outcomes
+
+- Belts with the Essence of Insanity modifier can receive two different corruption enchantments.
+- Vaal Cultivation Orbs on corrupted Ligurium Talismans now simulate three outcomes confirmed on Trade.
+- Record the change in remaining uses when applying an Ancient Infuser to a Unique Tablet.
+- Choose the outcome for Orbs of Chance and Infusers with unknown odds before recording the cost.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->
