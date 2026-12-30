@@ -13,29 +13,18 @@ Paste a Path of Exile 2 item, choose your modifiers and compare crafting odds an
 - **Compare costs** using the bill for materials and Trade for finished items.
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.13.0 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.13.0)
+## [v1.13.1 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.13.1)
 
-Start from scratch or copy an automatic path and choose your own currency, essences and Omens.
+You can now use the matching Bloodvial on a magic item by choosing an eligible suffix to replace with a Bloodmark.
 
 <details>
 <summary>More changes</summary>
 
-### Custom planner
+### Bloodvial fixes
 
-- Select Why this step to inspect cost and risk or Edit this step to change just one branch.
-- Choose modifiers, tiers and hit counts for each step, then retry, jump, stop or let the planner finish.
-
-### Limits and comparison
-
-- Set a budget, material limits and a maximum number of starts, with separate spending and visit limits per step.
-- Compare success, cost per finished item, protected losses and material use with the same item, goals and prices.
-- Simulate up to 100,000 runs per strategy and use the same seed to replay the first run.
-
-### Flowchart and templates
-
-- Select a node to edit it or follow a branch to its destination.
-- Save templates locally, share them as files and recalculate at current prices on another base of the same class.
-- Select Use in bench to practice without spending anything on material selection.
+- Reforge immediately or save the marked item and reveal it later without spending a second Bloodvial.
+- Both automatic and custom plans keep the item magic after reforging and check its remaining slots for the next step.
+- The bench now explains that a Bloodvial needs a replaceable suffix when your item has only prefixes.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->
