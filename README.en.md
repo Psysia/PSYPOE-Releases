@@ -13,24 +13,29 @@ Paste a Path of Exile 2 item, choose your modifiers and compare crafting odds an
 - **Compare costs** using the bill for materials and Trade for finished items.
 
 <!-- PSYPOE-CHANGES-BEGIN -->
-## [v1.12.3 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.12.3)
+## [v1.13.0 · What’s new](https://github.com/Psysia/PSYPOE-Releases/releases/tag/v1.13.0)
 
-Hover over an item and hold Alt to inspect modifiers on the bench, in the stash or in Scratch.
+Start from scratch or copy an automatic path and choose your own currency, essences and Omens.
 
 <details>
 <summary>More changes</summary>
 
-### Hold Alt for effects
+### Custom planner
 
-- Mageblood lists base effects once per distinct Legacy and shows the duplicate bonus separately.
-- Pale Sovereign's Demand shows the bonuses unlocked by each matching item for every rolled Affinity.
-- Megalomaniac, instilled amulets and Flesh Crucible now show their passive effects.
+- Select Why this step to inspect cost and risk or Edit this step to change just one branch.
+- Choose modifiers, tiers and hit counts for each step, then retry, jump, stop or let the planner finish.
 
-### Previews and controls
+### Limits and comparison
 
-- Heroic Tragedy and Undying Hate show how they transform keystones in radius.
-- Hold Alt to look up granted skills and keywords with descriptions.
-- Keep holding Alt to refresh details when switching cells or rerolling, and scroll to read longer descriptions.
+- Set a budget, material limits and a maximum number of starts, with separate spending and visit limits per step.
+- Compare success, cost per finished item, protected losses and material use with the same item, goals and prices.
+- Simulate up to 100,000 runs per strategy and use the same seed to replay the first run.
+
+### Flowchart and templates
+
+- Select a node to edit it or follow a branch to its destination.
+- Save templates locally, share them as files and recalculate at current prices on another base of the same class.
+- Select Use in bench to practice without spending anything on material selection.
 
 </details>
 <!-- PSYPOE-CHANGES-END -->
